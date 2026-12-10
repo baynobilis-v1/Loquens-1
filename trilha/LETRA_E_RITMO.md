@@ -13,7 +13,7 @@ Cada faixa tem duas partes: **ritmo** (andamento, compasso, onde há batida) e *
 | epico_1 | — | livre | livre | ⏳ em transcrição |
 | epico_2 | 132 | 4/4 | firme (a partir de 1:00) | instrumental |
 | epico_3 | 120 | 4/4 | firme | ⏳ em transcrição |
-| epico_4 | 100 | 4/4 | fraco (a partir de 1:15) | ⏳ em transcrição |
+| epico_4 | 100 | 4/4 | fraco (a partir de 1:15) | transcrita |
 | epico_5 | — | livre | livre | ininteligível |
 | loucura_1 | 78 | ternário | fraco, regular | instrumental |
 | loucura_2 | — | livre | livre (ondas) | instrumental |
@@ -49,7 +49,27 @@ Cada faixa tem duas partes: **ritmo** (andamento, compasso, onde há batida) e *
 ## epico_4 · Lux Aeterna
 **Ritmo:** Sem pulso até 1:15. Depois, **~100 BPM** (4/4) com pulso fraco a médio, mais claro entre 3:30 e 3:50.
 
-**Letra:** ⏳ transcrição em andamento. Voz detectada: coral (as faixas de formante cantado são fortes); letra não transcrita.
+**Letra (transcrita):** **Não é** o texto do Réquiem ("Lux aeterna luceat eis") que eu tinha deduzido do título. É um texto em latim moderno, provavelmente escrito para a música, que mistura fórmulas litúrgicas: *Kyrie eleison*, *Ora pro nobis*, *Dona pacem*, *Ave maris stella*. O refrão é "Sancta… Pax in aeternum… Lux in tenebris". A transcrição tem boa confiança; as palavras marcadas com (?) são reconstruções minhas de trechos mal transcritos. "Lux in tenebris" (luz nas trevas) combina muito com a Igreja da Noite Eterna.
+
+| Latim | Português |
+|---|---|
+| [0:18] Kyrie eleison, miserere nobis. | Senhor, tende piedade, tende piedade de nós. |
+| [0:28] In silentio cordis elevamus voces. | No silêncio do coração elevamos as vozes. |
+| [0:39] Ora pro nobis, lux tua maneat; dona pacem, Domine, et quietem animae (?) | Rogai por nós, que a vossa luz permaneça; dai a paz, Senhor, e o repouso da alma. |
+| [1:01] Sancta, sancta, sancta… | Santa, santa, santa… |
+| [1:11] Pax in aeternum, pax in aeternum | Paz para sempre, paz para sempre |
+| [1:16] Sancta, sancta, sancta… | Santa, santa, santa… |
+| [1:25] Lux in tenebris, lux in tenebris | Luz nas trevas, luz nas trevas |
+| [1:32] Sub umbra manus tuae | Sob a sombra da vossa mão |
+| [1:37] cadunt timores mei. | caem os meus medos. |
+| [1:42] Aqua viva, fons salutis, | Água viva, fonte de salvação, |
+| [1:47] lava cor meum (Deus?). | lavai o meu coração (ó Deus). |
+| [1:52] Ora pro nobis, lux tua maneat; dona pacem, Domine, et quietem animae (?) | Rogai por nós, que a vossa luz permaneça; dai a paz, Senhor, e o repouso da alma. |
+| [2:13] Sancta… / Pax in aeternum… / Sancta… | Santa… / Paz para sempre… / Santa… |
+| [2:37] Lux in tenebris, lux in tenebris | Luz nas trevas, luz nas trevas |
+| [2:44] Ave, maris stella, | Ave, estrela do mar, |
+| [2:51] duc nos in requiem; maneat nobiscum, Pater (?) | conduzi-nos ao descanso; que o Pai permaneça conosco. |
+| [3:07] Sancta… / Pax in aeternum… / Sancta… / Lux in tenebris (até o fim) | Santa… / Paz para sempre… / Santa… / Luz nas trevas |
 
 ## epico_5 · Epic Gregorian Choir
 **Ritmo:** Livre, sem batida: é canto. O detector oscila entre 90 e 140 BPM.
