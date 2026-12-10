@@ -2,10 +2,7 @@
 
 São 20 faixas analisadas, com duração, BPM, tom, voz, instrumentos, curva de intensidade, clima, uso por baixo da voz, loop e cenas.
 
-> **O que ficou de fora:** a rede do ambiente bloqueou o download dos modelos do **Whisper** (openaipublic.azureedge.net) e dos modelos de clima, instrumento e voz do **Essentia** (essentia.upf.edu). Por isso:
-> - **nenhuma letra foi transcrita**. Os campos `letra` e `letra_pt` estão vazios (`null`). Nas faixas com título litúrgico, o texto *provável* está em `letra_provavel` e `letra_provavel_pt`, deduzido do título e não do áudio;
-> - voz e instrumentos foram identificados pela leitura dos espectrogramas (vibrato, formantes, ataques) e por medidas do librosa e do Essentia (BPM, tom, volume, bandas de frequência). São estimativas **prováveis**, não certezas.
-> Se você liberar esses dois endereços no ambiente, eu rodo o Whisper e preencho as letras.
+> **Fontes:** as letras foram transcritas com o Whisper (modelo *medium*). Voz e instrumentos foram identificados pela leitura dos espectrogramas e por medidas do librosa e do Essentia, e são estimativas prováveis. Os modelos de clima do Essentia continuam bloqueados pela rede. A versão detalhada da letra (com tempos) e do ritmo está em **LETRA_E_RITMO.md**.
 
 **Legenda:** 🎙️ serve por baixo da voz da leitura · 🎧 só no modo "só trilha" · 🔁 faz loop bom
 
@@ -24,7 +21,7 @@ São 20 faixas analisadas, com duração, BPM, tom, voz, instrumentos, curva de 
 | medo_2 | medo | ✅ confirmado: medo / mistério |
 | medo_3 | medo | ✏️ corrigido: mistério / medo |
 | sagrado_1 | sagrado | ✅ confirmado: sagrado / calma |
-| sagrado_2 | sagrado | ✏️ corrigido: calma / sagrado |
+| sagrado_2 | sagrado | ✅ confirmado: sagrado / horror cósmico |
 | sagrado_3 | sagrado | ✅ confirmado: sagrado / tristeza |
 | sagrado_4 | sagrado | ✅ confirmado: sagrado / calma |
 | sagrado_5 | sagrado | ✅ confirmado: sagrado / calma |
@@ -40,7 +37,9 @@ São 20 faixas analisadas, com duração, BPM, tom, voz, instrumentos, curva de 
 - **Duração:** 2:10 · **Ritmo:** sem BPM fixo, livre (sem pulso marcado)
 - **Tom:** Dó menor
 - **Clima:** épico (secundário: sagrado)
-- **Voz:** coral sem palavras + voz solista aguda com vibrato e glissandos (aprox. 0:25 e 1:43)
+- **Voz:** coral sem palavras + voz solista aguda com vibrato e glissandos (aprox. 0:25 e 1:43); sem palavras (confirmado pelo Whisper)
+- **Ritmo:** Sem pulso: o tempo é livre, e o coral e as cordas andam em acordes longos. O detector oscila entre 115 e 170 BPM, sinal de que não há batida.
+- **Letra:** sem palavras
 - **Instrumentos:** coral, voz solista, cordas, metais graves (provável), drones/pads
 - **Intensidade:**
   - 0:00: começa cheio de imediato, sem introdução
@@ -63,6 +62,7 @@ São 20 faixas analisadas, com duração, BPM, tom, voz, instrumentos, curva de 
 - **Tom:** Fá maior
 - **Clima:** épico (secundário: esperança)
 - **Voz:** sem voz clara; pode haver um pad de coral ao fundo
+- **Ritmo:** Sem pulso até 0:45. A partir de 1:00 firma em 132 BPM (4/4), com pulso mais forte entre 1:15 e 3:10. A batida some no final (3:15).
 - **Instrumentos:** orquestra (cordas), metais, piano na introdução, percussão orquestral, pads
 - **Intensidade:**
   - 0:00–0:35: introdução suave
@@ -86,9 +86,9 @@ São 20 faixas analisadas, com duração, BPM, tom, voz, instrumentos, curva de 
 - **Duração:** 3:02 · **Ritmo:** 120 BPM, 4/4
 - **Tom:** Fá menor
 - **Clima:** ação (secundário: épico)
-- **Voz:** coral (provável, a partir de 1:30); sílabas latinas não transcritas
-- **Texto provável:** Título em latim, "Noctis Triumphus" ("Triunfo da Noite"). Pode ser só o nome da faixa.
-  - *Tradução:* Triunfo da Noite
+- **Voz:** coral com letra em latim moderno (razão contra os deuses: "Delenda sunt numina")
+- **Ritmo:** 120 BPM (4/4) firme a partir de 0:30, com ostinato de tambores e cordas. O trecho mais denso fica entre 1:30 e 2:00 (5 a 6 ataques por segundo). Entre 2:00 e 2:15 a batida fica mais rala e volta em seguida. É a faixa mais rítmica do conjunto.
+- **Letra (transcrita):** começa com *Sancta nox (?)*. A letra completa e a tradução estão em LETRA_E_RITMO.md.
 - **Instrumentos:** percussão (tambores, ostinato), cordas em ostinato, metais, coral
 - **Intensidade:**
   - 0:00–0:05: entrada rápida
@@ -111,9 +111,9 @@ São 20 faixas analisadas, com duração, BPM, tom, voz, instrumentos, curva de 
 - **Duração:** 3:55 · **Ritmo:** 100 BPM, 4/4
 - **Tom:** Mi♭ menor
 - **Clima:** sagrado (secundário: épico)
-- **Voz:** coral (as faixas de formante cantado são fortes); letra não transcrita
-- **Texto provável:** "Lux aeterna luceat eis, Domine, cum sanctis tuis in aeternum, quia pius es. Requiem aeternam dona eis, Domine, et lux perpetua luceat eis." (Communio da Missa de Réquiem). Isto é deduzido do título; não foi confirmado ouvindo.
-  - *Tradução:* "Que a luz eterna brilhe para eles, Senhor, com os teus santos para sempre, porque és piedoso. Dá-lhes o descanso eterno, Senhor, e que a luz perpétua brilhe para eles."
+- **Voz:** coral com letra em latim moderno (Kyrie, Ora pro nobis, Lux in tenebris)
+- **Ritmo:** Sem pulso até 1:15. Depois, ~100 BPM (4/4) com pulso fraco a médio, mais claro entre 3:30 e 3:50.
+- **Letra (transcrita):** começa com *Kyrie eleison, miserere nobis.*. A letra completa e a tradução estão em LETRA_E_RITMO.md.
 - **Instrumentos:** coral, cordas, percussão, pads/drones, sinos (provável)
 - **Intensidade:**
   - 0:00–0:18: introdução com pad e coral suave
@@ -128,7 +128,7 @@ São 20 faixas analisadas, com duração, BPM, tom, voz, instrumentos, curva de 
   - funeral de um Beyonder ou de alguém da igreja
   - vigília numa catedral da Deusa da Noite Eterna
   - momento de luto que vira determinação
-- **Obs.:** Coral solene com pulso. O salto em 0:18 é brusco; ele só pode ficar por baixo da voz se cortar a faixa até os primeiros 0:18 e repetir esse trecho.
+- **Obs.:** Coral solene com pulso. A letra transcrita não é o Réquiem: é um latim moderno escrito para a música. O salto em 0:18 é brusco. Por ter letra, não serve para tocar por baixo da voz.
 
 ## epico_5 · Epic Gregorian Choir 🎧
 *vjgalaxy* · `epico_5__epic-gregorian-choir__vjgalaxy.mp3`
@@ -136,7 +136,9 @@ São 20 faixas analisadas, com duração, BPM, tom, voz, instrumentos, curva de 
 - **Duração:** 2:11 · **Ritmo:** sem BPM fixo, livre (canto, sem pulso)
 - **Tom:** Fá menor (modal)
 - **Clima:** sagrado (secundário: épico)
-- **Voz:** coral masculino em estilo gregoriano, com melismas (aprox. 1:05); uma voz aguda com vibrato aparece por volta de 1:44
+- **Voz:** coral masculino em estilo gregoriano, com melismas (aprox. 1:05); uma voz aguda com vibrato aparece por volta de 1:44; o texto é ininteligível (provável pseudo-latim)
+- **Ritmo:** Livre, sem batida: é canto. O detector oscila entre 90 e 140 BPM.
+- **Letra:** ininteligível
 - **Instrumentos:** coral, pads, cordas graves, percussão leve (impactos)
 - **Intensidade:**
   - 0:00–0:12: o coral começa forte
@@ -160,6 +162,7 @@ São 20 faixas analisadas, com duração, BPM, tom, voz, instrumentos, curva de 
 - **Tom:** Lá menor (ambíguo com Ré menor)
 - **Clima:** tensão (secundário: loucura)
 - **Voz:** sem voz
+- **Ritmo:** 78 BPM em compasso ternário (3/4 ou 6/8), muito regular do começo ao fim. O pulso é discreto, quase uma valsa lenta e sombria.
 - **Instrumentos:** drone grave/sub, sintetizador e pads, cordas sustentadas (provável), pulso grave
 - **Intensidade:**
   - 0:00–0:06: só um drone baixo
@@ -183,6 +186,7 @@ São 20 faixas analisadas, com duração, BPM, tom, voz, instrumentos, curva de 
 - **Tom:** sem centro tonal claro (o detector oscila entre Dó maior e Dó menor)
 - **Clima:** loucura (secundário: horror cósmico)
 - **Voz:** sem voz
+- **Ritmo:** Sem compasso. Ondas de ruído com estouros a cada 10 s, aproximadamente (0:17, 0:28, 0:38, 0:47, 0:50), ficando mais rápidas depois de 0:55.
 - **Instrumentos:** ruído distorcido, drones graves/sub, impactos, risers (crescendos de ruído)
 - **Intensidade:**
   - 0:00–0:12: primeira onda de ruído crescendo
@@ -205,6 +209,7 @@ São 20 faixas analisadas, com duração, BPM, tom, voz, instrumentos, curva de 
 - **Tom:** Dó menor
 - **Clima:** medo (secundário: tensão)
 - **Voz:** sem voz clara
+- **Ritmo:** Sem pulso até 1:15 (só ecos e ondas). De 1:15 até o fim: 120 BPM (4/4) firme. Pausa total em 2:33–2:37 e retorno forte.
 - **Instrumentos:** drones, notas sustentadas de cordas/sintetizador, whooshes e risers, impactos, percussão em ostinato (a partir de 1:42)
 - **Intensidade:**
   - 0:00–1:40: atmosfera sombria com ondas de ruído (ecos) a cada 10 s, aproximadamente, em volume médio
@@ -228,6 +233,7 @@ São 20 faixas analisadas, com duração, BPM, tom, voz, instrumentos, curva de 
 - **Tom:** pouco tonal/cromático (o detector dá Fá maior com confiança baixa)
 - **Clima:** medo (secundário: mistério)
 - **Voz:** sem voz
+- **Ritmo:** Irregular: notas e acordes de piano soltos, sem batida estável (o detector varia entre 83 e 136).
 - **Instrumentos:** piano (notas soltas, graves e médias), cordas sustentadas, pads
 - **Intensidade:**
   - 0:00–0:55: notas de piano esparsas com sustentação, volume médio
@@ -249,6 +255,7 @@ São 20 faixas analisadas, com duração, BPM, tom, voz, instrumentos, curva de 
 - **Tom:** Dó♯ (ambíguo entre maior e menor)
 - **Clima:** mistério (secundário: medo)
 - **Voz:** sem voz
+- **Ritmo:** 95 BPM (4/4) firme até 0:40. Depois só um drone, sem pulso.
 - **Instrumentos:** teclas brilhantes (caixinha de música, celesta ou cravo; provável), piano, cordas/pads
 - **Intensidade:**
   - 0:00–0:10: figura repetida em notas agudas e rápidas
@@ -269,7 +276,9 @@ São 20 faixas analisadas, com duração, BPM, tom, voz, instrumentos, curva de 
 - **Duração:** 4:20 · **Ritmo:** sem BPM fixo, livre (ambiente)
 - **Tom:** Dó menor
 - **Clima:** sagrado (secundário: calma)
-- **Voz:** vozes/coral sem palavras em ondas suaves (faixas de formante a 2–3 kHz, por exemplo em 0:51)
+- **Voz:** vozes/coral sem palavras em ondas suaves (faixas de formante a 2–3 kHz, por exemplo em 0:51); sem palavras (confirmado pelo Whisper)
+- **Ritmo:** Livre (ambiente), sem batida.
+- **Letra:** sem palavras
 - **Instrumentos:** pads, coral sem palavras, drone grave, sinos ou efeitos suaves (provável)
 - **Intensidade:**
   - 0:00–0:10: fade-in curto
@@ -282,24 +291,26 @@ São 20 faixas analisadas, com duração, BPM, tom, voz, instrumentos, curva de 
   - sonho com um lugar sagrado
 - **Obs.:** É a melhor faixa sagrada para tocar por baixo da voz: longa (4:20), sem picos e grave. O coral é só textura, sem palavras. Faz loop com crossfade de 3 a 5 s.
 
-## sagrado_2 · Divine Reverie 🎙️
+## sagrado_2 · Divine Reverie 🎧
 *godsfavoritearts* · `sagrado_2__divine-reverie__godsfavoritearts.mp3`
 
 - **Duração:** 2:00 · **Ritmo:** 120 BPM, ternário (3/4, valsa lenta)
 - **Tom:** Mi menor (ou Sol maior)
-- **Clima:** calma (secundário: sagrado)
-- **Voz:** sem voz
-- **Instrumentos:** piano/harpa em arpejos, drone grave, pads, celesta ou caixinha de música no final
+- **Clima:** sagrado (secundário: horror cósmico)
+- **Voz:** canto com letra em inglês (0:00–1:30), sobre uma divindade cósmica (Shiva, provável)
+- **Ritmo:** 120 BPM em compasso ternário (3/4), com arpejos contínuos. O pulso é suave, sentido no arpejo e não em percussão. A partir de 1:30 sobram notas soltas.
+- **Letra (transcrita (inglês)):** começa com *Floating in the cosmic sea,*. A letra completa e a tradução estão em LETRA_E_RITMO.md.
+- **Instrumentos:** voz cantada, piano/harpa em arpejos, drone grave, pads, celesta no final
 - **Intensidade:**
   - 0:00–1:30: arpejos constantes em volume estável
   - 1:30–1:37: cai
   - 1:38–2:00: final só com notas de celesta ou caixinha de música, muito baixo
-- **Por baixo da voz:** sim · **Loop bom:** não
+- **Por baixo da voz:** não · **Loop bom:** não
 - **Cenas:**
-  - amanhecer tranquilo numa casa simples
-  - lembrança da família
-  - descanso depois de um capítulo difícil
-- **Obs.:** É etérea e mais calma do que sagrada. O trecho 0:00–1:30 faz um loop bom. O final com celesta pode servir como transição.
+  - culto a um deus antigo ou pagão
+  - ritual de invocação de uma entidade
+  - visão de um deus que cria e destrói
+- **Obs.:** Correção: tem voz e letra (ver o campo letra), então não serve para tocar por baixo da voz da leitura. O trecho final 1:30–2:00, só com celesta, serve. O trecho 0:00–1:30 faz loop, mas tem voz.
 
 ## sagrado_3 · Echoes of the Sacred 🎧
 *fonollosa* · `sagrado_3__echoes-of-the-sacred__fonollosa.mp3`
@@ -307,7 +318,9 @@ São 20 faixas analisadas, com duração, BPM, tom, voz, instrumentos, curva de 
 - **Duração:** 2:11 · **Ritmo:** 120 BPM, 4/4 (pulso suave)
 - **Tom:** Si menor
 - **Clima:** sagrado (secundário: tristeza)
-- **Voz:** voz feminina solista sem palavras (vocalise de soprano, vibrato nítido em 0:26 e 1:44)
+- **Voz:** voz feminina solista sem palavras (vocalise de soprano, vibrato nítido em 0:26 e 1:44); sem palavras (confirmado pelo Whisper)
+- **Ritmo:** 120 BPM (4/4) suave e muito estável do começo ao fim, sem percussão forte.
+- **Letra:** sem palavras
 - **Instrumentos:** voz feminina, pads, cordas suaves
 - **Intensidade:**
   - 0:00–0:04: silêncio e entrada
@@ -327,7 +340,9 @@ São 20 faixas analisadas, com duração, BPM, tom, voz, instrumentos, curva de 
 - **Duração:** 0:58 · **Ritmo:** sem BPM fixo, livre (acordes sustentados)
 - **Tom:** Lá♭ maior
 - **Clima:** sagrado (secundário: calma)
-- **Voz:** coral sem palavras (provável), misturado ao órgão
+- **Voz:** coral sem palavras (provável), misturado ao órgão; sem palavras (confirmado pelo Whisper)
+- **Ritmo:** Livre: acordes sustentados de órgão, sem batida.
+- **Letra:** sem palavras
 - **Instrumentos:** órgão de tubos, coral
 - **Intensidade:**
   - 0:00–0:01: entrada rápida
@@ -346,9 +361,9 @@ São 20 faixas analisadas, com duração, BPM, tom, voz, instrumentos, curva de 
 - **Duração:** 3:18 · **Ritmo:** sem BPM fixo, livre (cantochão)
 - **Tom:** Sol menor (modal)
 - **Clima:** sagrado (secundário: calma)
-- **Voz:** canto gregoriano com letra em latim: voz solista no início e coral a partir de 0:45, sobre um drone
-- **Texto provável:** "Regina caeli, laetare, alleluia. Quia quem meruisti portare, alleluia. Resurrexit, sicut dixit, alleluia. Ora pro nobis Deum, alleluia." (antífona mariana do tempo pascal). Deduzido do título.
-  - *Tradução:* "Rainha do céu, alegrai-vos, aleluia. Porque aquele que merecestes trazer em vosso seio, aleluia, ressuscitou como disse, aleluia. Rogai a Deus por nós, aleluia."
+- **Voz:** canto gregoriano em latim: antífona Regina Caeli + versículo + oração (transcrito)
+- **Ritmo:** Livre: cantochão (ritmo das palavras), sem batida.
+- **Letra (transcrita):** começa com *Regina caeli, laetare, alleluia.*. A letra completa e a tradução estão em LETRA_E_RITMO.md.
 - **Instrumentos:** voz/coral, drone ou órgão grave, pads
 - **Intensidade:**
   - 0:00–0:45: voz solista em frases curtas, com silêncios entre elas
@@ -372,9 +387,9 @@ São 20 faixas analisadas, com duração, BPM, tom, voz, instrumentos, curva de 
 - **Duração:** 2:19 · **Ritmo:** sem BPM fixo, livre
 - **Tom:** Fá♯ maior
 - **Clima:** sagrado (secundário: mistério)
-- **Voz:** provável canto masculino muito reverberado, afundado num drone (formantes fracos, vogais quase indistinguíveis)
-- **Texto provável:** "Alleluia" (repetido), deduzido do título. Não confirmado.
-  - *Tradução:* "Aleluia" (louvai a Deus)
+- **Voz:** provável canto masculino muito reverberado, afundado num drone (formantes fracos, vogais quase indistinguíveis); sem palavras (confirmado pelo Whisper)
+- **Ritmo:** Livre: drone com canto, sem batida.
+- **Letra:** nenhuma palavra reconhecível
 - **Instrumentos:** drone grave, canto masculino (provável), pads, reverberação de catedral
 - **Intensidade:**
   - 0:00–0:15: fade-in
@@ -394,6 +409,7 @@ São 20 faixas analisadas, com duração, BPM, tom, voz, instrumentos, curva de 
 - **Tom:** Lá maior (ou Fá♯ menor)
 - **Clima:** solidão (secundário: tristeza)
 - **Voz:** sem voz
+- **Ritmo:** 81 BPM (4/4), estável. O piano anda em colcheias (o detector dá 162, o dobro).
 - **Instrumentos:** piano, cordas/pads, baixo suave
 - **Intensidade:**
   - 0:00–0:05: entra
@@ -414,6 +430,7 @@ São 20 faixas analisadas, com duração, BPM, tom, voz, instrumentos, curva de 
 - **Tom:** Mi♭ maior
 - **Clima:** solidão (secundário: calma)
 - **Voz:** sem voz
+- **Ritmo:** Rubato: o piano solo acelera e desacelera livremente (entre ~100 e ~136). Não segue batida fixa.
 - **Instrumentos:** piano solo
 - **Intensidade:**
   - 0:00–1:55: frases curtas de piano com pausas, baixo
@@ -434,7 +451,9 @@ São 20 faixas analisadas, com duração, BPM, tom, voz, instrumentos, curva de 
 - **Duração:** 9:12 · **Ritmo:** 96 BPM, 4/4 (binário)
 - **Tom:** pouco tonal (drone; Lá menor/Fá)
 - **Clima:** tensão (secundário: mistério)
-- **Voz:** textura com formantes no início (0:20–1:30) que pode ser coro sintético; vibrato por volta de 4:20
+- **Voz:** textura com formantes no início (0:20–1:30) que pode ser coro sintético; vibrato por volta de 4:20; sem palavras (confirmado pelo Whisper)
+- **Ritmo:** Pulsação grave muito fraca em ~96 BPM, constante por 9 minutos. Na prática não se sente batida, só um latejar.
+- **Letra:** sem palavras
 - **Instrumentos:** drones graves/sub, pads sintéticos, pulso grave, coro sintético ou cordas (provável)
 - **Intensidade:**
   - 0:00–0:12: fade-in
@@ -458,6 +477,7 @@ São 20 faixas analisadas, com duração, BPM, tom, voz, instrumentos, curva de 
 - **Tom:** Lá menor (progressão com Fá maior)
 - **Clima:** tristeza (secundário: solidão)
 - **Voz:** sem voz
+- **Ritmo:** 99 BPM (4/4) muito estável. O piano faz notas rápidas (4 a 5 por segundo) e o pulso fica mais claro depois de 0:45.
 - **Instrumentos:** piano, cordas/pads (a partir de 0:38)
 - **Intensidade:**
   - 0:00–0:38: piano sozinho
@@ -475,7 +495,6 @@ São 20 faixas analisadas, com duração, BPM, tom, voz, instrumentos, curva de 
 
 - **tensão:** loucura_1, tensao_1
 - **sagrado:** sagrado_1, sagrado_4, sagrado_6
-- **calma:** sagrado_2
 - **solidão:** solidao_1, solidao_2
 - **tristeza:** tristeza_1
 - Trechos que podem ser cortados para tocar por baixo da voz: **medo_1** (0:00–1:40), **medo_2** (1:15–1:45) e **epico_4** (0:00–0:18, em loop)
@@ -483,8 +502,8 @@ São 20 faixas analisadas, com duração, BPM, tom, voz, instrumentos, curva de 
 ## Climas que ainda faltam (para baixar)
 
 1. **Mistério** (prioridade). Não há nenhuma faixa feita para isso; só tensao_1 e medo_3 chegam perto. Falta o clima de investigação vitoriana: cordas em pizzicato, relógio, cravo, contrabaixo, piano grave em staccato. Procure *"victorian mystery"*, *"detective"* ou *"noir investigation"*.
-2. **Horror cósmico.** loucura_2 é ruído e medo_1 é horror de trailer. Falta um drone longo, imenso, sem pulso e com sons "impossíveis", para tocar por baixo da voz. Procure *"cosmic horror ambient"*, *"lovecraftian drone"* ou *"dark ambient abyss"*.
-3. **Calma neutra.** Só existe calma com cara de igreja (sagrado_1, sagrado_2, sagrado_4). Falta uma calma do cotidiano: Backlund, café, casa, rua com chuva leve. Procure *"victorian ambient"*, *"gentle piano rain"* ou *"cozy music box"*.
+2. **Horror cósmico.** loucura_2 é ruído, medo_1 é horror de trailer e sagrado_2 é cósmica, mas tem voz. Falta um drone longo, imenso, sem pulso e com sons "impossíveis", para tocar por baixo da voz. Procure *"cosmic horror ambient"*, *"lovecraftian drone"* ou *"dark ambient abyss"*.
+3. **Calma neutra.** Só existe calma com cara de igreja (sagrado_1 e sagrado_4). Falta uma calma do cotidiano: Backlund, café, casa, rua com chuva leve. Procure *"victorian ambient"*, *"gentle piano rain"* ou *"cozy music box"*.
 4. **Ação.** Só epico_3 funciona. Falta perseguição com percussão rápida (140 BPM ou mais), além de faixas de luta mais curtas. Procure *"chase orchestral"* ou *"dark action percussion"*.
 5. **Medo e loucura por baixo da voz.** As faixas de medo e loucura têm sustos ou ondas fortes. Falta um medo baixo e contínuo (cordas dissonantes, respiração, sussurro sem palavras). Procure *"horror ambience underscore"* ou *"creepy drone loop"*.
 6. **Esperança suave.** epico_2 é heroica e alta demais. Falta uma esperança baixinha (piano e cordas em tom maior) para tocar por baixo da voz. Procure *"hopeful piano strings"* ou *"uplifting ambient"*.

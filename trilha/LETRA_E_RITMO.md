@@ -21,7 +21,7 @@ Cada faixa tem duas partes: **ritmo** (andamento, compasso, onde há batida) e *
 | medo_2 | — | irregular | irregular | instrumental |
 | medo_3 | 95 | 4/4 | firme (até 0:40) | instrumental |
 | sagrado_1 | — | livre | livre | sem palavras |
-| sagrado_2 | 120 | ternário | suave | instrumental |
+| sagrado_2 | 120 | ternário | suave | transcrita (inglês) |
 | sagrado_3 | 120 | 4/4 | firme | sem palavras |
 | sagrado_4 | — | livre | livre | sem palavras |
 | sagrado_5 | — | livre | livre (cantochão) | transcrita |
@@ -39,7 +39,7 @@ Cada faixa tem duas partes: **ritmo** (andamento, compasso, onde há batida) e *
 ## epico_2 · Divine Horizon
 **Ritmo:** Sem pulso até 0:45. A partir de 1:00 firma em **132 BPM** (4/4), com pulso mais forte entre 1:15 e 3:10. A batida some no final (3:15).
 
-**Letra:** instrumental, sem voz.
+**Letra:** instrumental, sem voz. O Whisper não achou fala; o que ele escreveu, como "Music", "you" ou frases repetidas, tinha alta probabilidade de não ser fala e foi descartado.
 
 ## epico_3 · Noctis Triumphus
 **Ritmo:** **120 BPM** (4/4) firme a partir de 0:30, com ostinato de tambores e cordas. O trecho mais denso fica entre 1:30 e 2:00 (5 a 6 ataques por segundo). Entre 2:00 e 2:15 a batida fica mais rala e volta em seguida. É a faixa mais rítmica do conjunto.
@@ -106,27 +106,27 @@ Cada faixa tem duas partes: **ritmo** (andamento, compasso, onde há batida) e *
 ## loucura_1 · Thriller
 **Ritmo:** **78 BPM** em compasso ternário (3/4 ou 6/8), muito regular do começo ao fim. O pulso é discreto, quase uma valsa lenta e sombria.
 
-**Letra:** instrumental, sem voz.
+**Letra:** instrumental, sem voz. O Whisper não achou fala; o que ele escreveu, como "Music", "you" ou frases repetidas, tinha alta probabilidade de não ser fala e foi descartado.
 
 ## loucura_2 · Horror Distorted
 **Ritmo:** Sem compasso. Ondas de ruído com estouros a cada 10 s, aproximadamente (0:17, 0:28, 0:38, 0:47, 0:50), ficando mais rápidas depois de 0:55.
 
-**Letra:** instrumental, sem voz.
+**Letra:** instrumental, sem voz. O Whisper não achou fala; o que ele escreveu, como "Music", "you" ou frases repetidas, tinha alta probabilidade de não ser fala e foi descartado.
 
 ## medo_1 · Echoes of Fear
 **Ritmo:** Sem pulso até 1:15 (só ecos e ondas). De 1:15 até o fim: **120 BPM** (4/4) firme. Pausa total em 2:33–2:37 e retorno forte.
 
-**Letra:** instrumental, sem voz.
+**Letra:** instrumental, sem voz. O Whisper não achou fala; o que ele escreveu, como "Music", "you" ou frases repetidas, tinha alta probabilidade de não ser fala e foi descartado.
 
 ## medo_2 · Horror Creepy
 **Ritmo:** Irregular: notas e acordes de piano soltos, sem batida estável (o detector varia entre 83 e 136).
 
-**Letra:** instrumental, sem voz.
+**Letra:** instrumental, sem voz. O Whisper não achou fala; o que ele escreveu, como "Music", "you" ou frases repetidas, tinha alta probabilidade de não ser fala e foi descartado.
 
 ## medo_3 · Halloween Horror BGM
 **Ritmo:** **95 BPM** (4/4) firme até 0:40. Depois só um drone, sem pulso.
 
-**Letra:** instrumental, sem voz.
+**Letra:** instrumental, sem voz. O Whisper não achou fala; o que ele escreveu, como "Music", "you" ou frases repetidas, tinha alta probabilidade de não ser fala e foi descartado.
 
 ## sagrado_1 · Ambient Sacred
 **Ritmo:** Livre (ambiente), sem batida.
@@ -136,7 +136,25 @@ Cada faixa tem duas partes: **ritmo** (andamento, compasso, onde há batida) e *
 ## sagrado_2 · Divine Reverie
 **Ritmo:** **120 BPM** em compasso ternário (3/4), com arpejos contínuos. O pulso é suave, sentido no arpejo e não em percussão. A partir de 1:30 sobram notas soltas.
 
-**Letra:** instrumental, sem voz.
+**Letra (transcrita (inglês)):** **Correção importante:** na primeira análise marquei esta faixa como instrumental, mas ela tem **canto com letra em inglês** de 0:00 a 1:30. Os versos rimam e o Whisper deu baixa probabilidade de não haver fala, então a letra é real. O Whisper escreveu "Seaward" e "Sea was", que pelo contexto são quase certamente "Shiva" ("o destruidor, o criador", "coroa de serpentes", "em transe eu danço" descrevem o Shiva dançarino). Por isso as linhas com Shiva estão marcadas com (?). Por ter letra, **não serve para tocar por baixo da voz da leitura**; o trecho 1:30–2:00, só com celesta, ainda serve. O tema de uma divindade cósmica que destrói e cria combina mais com **horror cósmico/sagrado** (deuses antigos, culto pagão) do que com calma.
+
+| Latim | Português |
+|---|---|
+| [0:00] Floating in the cosmic sea, | Flutuando no mar cósmico, |
+| [0:06] Shiva guides my destiny. (?) | Shiva guia o meu destino. |
+| [0:12] With eyes of fire, crown of snakes, | Com olhos de fogo e coroa de serpentes, |
+| [0:18] In trance I dance, my soul awakes. | em transe eu danço, minha alma desperta. |
+| [0:24] Infinite power, eternal grace, | Poder infinito, graça eterna, |
+| [0:30] Shiva's love I embraced. (?) | o amor de Shiva eu abracei. |
+| [0:36] Lost in the rhythms of the universe, | Perdido nos ritmos do universo, |
+| [0:41] I surrender to this cosmic thirst (?). | eu me entrego a esta sede cósmica. |
+| [0:48] Is there a Shiva that's unseen? (?) | Existe um Shiva que não se vê? |
+| [0:58] The destroyer, the creator… (final da frase incerto) | O destruidor, o criador… |
+| [1:06] In temples adorned with flowers and sand, | Em templos enfeitados com flores e areia, |
+| [1:12] the sacred fire that shines | o fogo sagrado que brilha |
+| [1:18] as we present | enquanto oferecemos |
+| [1:24] love… | amor… |
+| [1:30–2:00] sem voz (só celesta) | — |
 
 ## sagrado_3 · Echoes of the Sacred
 **Ritmo:** **120 BPM** (4/4) suave e muito estável do começo ao fim, sem percussão forte.
@@ -174,12 +192,12 @@ Cada faixa tem duas partes: **ritmo** (andamento, compasso, onde há batida) e *
 ## solidao_1 · Lonely
 **Ritmo:** **81 BPM** (4/4), estável. O piano anda em colcheias (o detector dá 162, o dobro).
 
-**Letra:** instrumental, sem voz.
+**Letra:** instrumental, sem voz. O Whisper não achou fala; o que ele escreveu, como "Music", "you" ou frases repetidas, tinha alta probabilidade de não ser fala e foi descartado.
 
 ## solidao_2 · Alone
 **Ritmo:** Rubato: o piano solo acelera e desacelera livremente (entre ~100 e ~136). Não segue batida fixa.
 
-**Letra:** instrumental, sem voz.
+**Letra:** instrumental, sem voz. O Whisper não achou fala; o que ele escreveu, como "Music", "you" ou frases repetidas, tinha alta probabilidade de não ser fala e foi descartado.
 
 ## tensao_1 · Seize Them
 **Ritmo:** Pulsação grave muito fraca em ~96 BPM, constante por 9 minutos. Na prática não se sente batida, só um latejar.
@@ -189,5 +207,5 @@ Cada faixa tem duas partes: **ritmo** (andamento, compasso, onde há batida) e *
 ## tristeza_1 · Cinematic Sad Piano
 **Ritmo:** **99 BPM** (4/4) muito estável. O piano faz notas rápidas (4 a 5 por segundo) e o pulso fica mais claro depois de 0:45.
 
-**Letra:** instrumental, sem voz.
+**Letra:** instrumental, sem voz. O Whisper não achou fala; o que ele escreveu, como "Music", "you" ou frases repetidas, tinha alta probabilidade de não ser fala e foi descartado.
 

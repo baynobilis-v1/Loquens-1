@@ -8,11 +8,9 @@
     "bpm": null,
     "compasso": "livre (sem pulso marcado)",
     "tom": "Dó menor",
-    "voz": "coral sem palavras + voz solista aguda com vibrato e glissandos (aprox. 0:25 e 1:43)",
+    "voz": "coral sem palavras + voz solista aguda com vibrato e glissandos (aprox. 0:25 e 1:43); sem palavras (confirmado pelo Whisper)",
     "letra": null,
     "letra_pt": null,
-    "letra_provavel": null,
-    "letra_provavel_pt": null,
     "instrumentos": [
       "coral",
       "voz solista",
@@ -56,7 +54,9 @@
       "clímax de batalha contra um ser de alta Sequência"
     ],
     "loudness_lufs": -11.2,
-    "observacoes": "Muito alta e comprimida (LUFS −11): é a mais alta do conjunto. Sem pulso de bateria. Só serve para o modo \"só trilha\"."
+    "observacoes": "Muito alta e comprimida (LUFS −11): é a mais alta do conjunto. Sem pulso de bateria. Só serve para o modo \"só trilha\".",
+    "ritmo": "Sem pulso: o tempo é livre, e o coral e as cordas andam em acordes longos. O detector oscila entre 115 e 170 BPM, sinal de que não há batida.",
+    "letra_status": "sem palavras"
   },
   {
     "arquivo": "epico_2__divine-horizon__megis-music.mp3",
@@ -70,8 +70,6 @@
     "voz": "sem voz clara; pode haver um pad de coral ao fundo",
     "letra": null,
     "letra_pt": null,
-    "letra_provavel": null,
-    "letra_provavel_pt": null,
     "instrumentos": [
       "orquestra (cordas)",
       "metais",
@@ -123,7 +121,9 @@
       "vista de uma cidade ou catedral ao longe"
     ],
     "loudness_lufs": -12.9,
-    "observacoes": "Faixa heroica em tom maior, a mais esperançosa do conjunto. Tem cortes e reentradas bruscas (2:32 e 3:12)."
+    "observacoes": "Faixa heroica em tom maior, a mais esperançosa do conjunto. Tem cortes e reentradas bruscas (2:32 e 3:12).",
+    "ritmo": "Sem pulso até 0:45. A partir de 1:00 firma em 132 BPM (4/4), com pulso mais forte entre 1:15 e 3:10. A batida some no final (3:15).",
+    "letra_status": "instrumental"
   },
   {
     "arquivo": "epico_3__noctis-triumphus__g_parry0.mp3",
@@ -134,11 +134,9 @@
     "bpm": 120,
     "compasso": "4/4",
     "tom": "Fá menor",
-    "voz": "coral (provável, a partir de 1:30); sílabas latinas não transcritas",
-    "letra": null,
-    "letra_pt": null,
-    "letra_provavel": "Título em latim, \"Noctis Triumphus\" (\"Triunfo da Noite\"). Pode ser só o nome da faixa.",
-    "letra_provavel_pt": "Triunfo da Noite",
+    "voz": "coral com letra em latim moderno (razão contra os deuses: \"Delenda sunt numina\")",
+    "letra": "[0:00] Sancta nox (?)\n[0:15] Aperi oculos\n[0:19] Sancta nox (?)\n[0:22] Frange vincula\n[0:26] Nunc, nunc, mens mea, in silentio tibi confide (?)\n[0:42] Ex umbris mendacium (?), ex lapide altarium\n[0:50] Superbia surgit (?)\n[0:54] Veritas humana\n[0:59] Per vocem noctis (?)\n[1:02] Ignem sterilem delet (?)\n[1:06] Flamma rationis crescit\n[1:10] Corda liberans\n[1:14] Libera, libera tandem\n[1:18] Liberat lucem naturae\n[1:26] Nox profunda, lumen verum\n[1:34] Nunc, nunc, mens mea\n[1:37] in corde pavoris\n[1:40] fax… surgit (?)\n[1:48–2:18] coral sem texto reconhecível\n[2:18] In altum levamus (?)\n[2:22] Amen\n[2:25] Delenda sunt numina\n[2:30] Nox profunda, lumen verum\n[2:48–fim] instrumental / sem texto",
+    "letra_pt": "Noite santa\nAbre os olhos\nNoite santa\nQuebra as correntes\nAgora, agora, minha mente, no silêncio confia em ti\nDas sombras, a mentira; da pedra dos altares\nO orgulho se ergue\nVerdade humana\nPela voz da noite\nApaga o fogo estéril\nA chama da razão cresce\nLibertando os corações\nLivre, livre enfim\nLiberta a luz da natureza\nNoite profunda, luz verdadeira\nAgora, agora, minha mente\nno coração do medo\numa tocha se ergue\n—\nAo alto erguemos\nAmém\nOs deuses devem ser destruídos\nNoite profunda, luz verdadeira\n—",
     "instrumentos": [
       "percussão (tambores, ostinato)",
       "cordas em ostinato",
@@ -185,7 +183,9 @@
       "corrida contra o tempo para impedir um ritual"
     ],
     "loudness_lufs": -13.6,
-    "observacoes": "A única faixa de ação com pulso firme. Começo e fim têm harmonia muito parecida (correlação 0,96): faz um bom loop se o trecho começar em 0:05."
+    "observacoes": "A única faixa de ação com pulso firme. Começo e fim têm harmonia muito parecida (correlação 0,96): faz um bom loop se o trecho começar em 0:05.",
+    "ritmo": "120 BPM (4/4) firme a partir de 0:30, com ostinato de tambores e cordas. O trecho mais denso fica entre 1:30 e 2:00 (5 a 6 ataques por segundo). Entre 2:00 e 2:15 a batida fica mais rala e volta em seguida. É a faixa mais rítmica do conjunto.",
+    "letra_status": "transcrita"
   },
   {
     "arquivo": "epico_4__lux-aeterna__valerystarfell.mp3",
@@ -196,11 +196,9 @@
     "bpm": 100,
     "compasso": "4/4",
     "tom": "Mi♭ menor",
-    "voz": "coral (as faixas de formante cantado são fortes); letra não transcrita",
-    "letra": null,
-    "letra_pt": null,
-    "letra_provavel": "\"Lux aeterna luceat eis, Domine, cum sanctis tuis in aeternum, quia pius es. Requiem aeternam dona eis, Domine, et lux perpetua luceat eis.\" (Communio da Missa de Réquiem). Isto é deduzido do título; não foi confirmado ouvindo.",
-    "letra_provavel_pt": "\"Que a luz eterna brilhe para eles, Senhor, com os teus santos para sempre, porque és piedoso. Dá-lhes o descanso eterno, Senhor, e que a luz perpétua brilhe para eles.\"",
+    "voz": "coral com letra em latim moderno (Kyrie, Ora pro nobis, Lux in tenebris)",
+    "letra": "[0:18] Kyrie eleison, miserere nobis.\n[0:28] In silentio cordis elevamus voces.\n[0:39] Ora pro nobis, lux tua maneat; dona pacem, Domine, et quietem animae (?)\n[1:01] Sancta, sancta, sancta…\n[1:11] Pax in aeternum, pax in aeternum\n[1:16] Sancta, sancta, sancta…\n[1:25] Lux in tenebris, lux in tenebris\n[1:32] Sub umbra manus tuae\n[1:37] cadunt timores mei.\n[1:42] Aqua viva, fons salutis,\n[1:47] lava cor meum (Deus?).\n[1:52] Ora pro nobis, lux tua maneat; dona pacem, Domine, et quietem animae (?)\n[2:13] Sancta… / Pax in aeternum… / Sancta…\n[2:37] Lux in tenebris, lux in tenebris\n[2:44] Ave, maris stella,\n[2:51] duc nos in requiem; maneat nobiscum, Pater (?)\n[3:07] Sancta… / Pax in aeternum… / Sancta… / Lux in tenebris (até o fim)",
+    "letra_pt": "Senhor, tende piedade, tende piedade de nós.\nNo silêncio do coração elevamos as vozes.\nRogai por nós, que a vossa luz permaneça; dai a paz, Senhor, e o repouso da alma.\nSanta, santa, santa…\nPaz para sempre, paz para sempre\nSanta, santa, santa…\nLuz nas trevas, luz nas trevas\nSob a sombra da vossa mão\ncaem os meus medos.\nÁgua viva, fonte de salvação,\nlavai o meu coração (ó Deus).\nRogai por nós, que a vossa luz permaneça; dai a paz, Senhor, e o repouso da alma.\nSanta… / Paz para sempre… / Santa…\nLuz nas trevas, luz nas trevas\nAve, estrela do mar,\nconduzi-nos ao descanso; que o Pai permaneça conosco.\nSanta… / Paz para sempre… / Santa… / Luz nas trevas",
     "instrumentos": [
       "coral",
       "cordas",
@@ -248,7 +246,9 @@
       "momento de luto que vira determinação"
     ],
     "loudness_lufs": -16.0,
-    "observacoes": "Coral solene com pulso. O salto em 0:18 é brusco; ele só pode ficar por baixo da voz se cortar a faixa até os primeiros 0:18 e repetir esse trecho."
+    "observacoes": "Coral solene com pulso. A letra transcrita não é o Réquiem: é um latim moderno escrito para a música. O salto em 0:18 é brusco. Por ter letra, não serve para tocar por baixo da voz.",
+    "ritmo": "Sem pulso até 1:15. Depois, ~100 BPM (4/4) com pulso fraco a médio, mais claro entre 3:30 e 3:50.",
+    "letra_status": "transcrita"
   },
   {
     "arquivo": "epico_5__epic-gregorian-choir__vjgalaxy.mp3",
@@ -259,11 +259,9 @@
     "bpm": null,
     "compasso": "livre (canto, sem pulso)",
     "tom": "Fá menor (modal)",
-    "voz": "coral masculino em estilo gregoriano, com melismas (aprox. 1:05); uma voz aguda com vibrato aparece por volta de 1:44",
+    "voz": "coral masculino em estilo gregoriano, com melismas (aprox. 1:05); uma voz aguda com vibrato aparece por volta de 1:44; o texto é ininteligível (provável pseudo-latim)",
     "letra": null,
     "letra_pt": null,
-    "letra_provavel": null,
-    "letra_provavel_pt": null,
     "instrumentos": [
       "coral",
       "pads",
@@ -310,7 +308,9 @@
       "revelação de um segredo da igreja"
     ],
     "loudness_lufs": -15.2,
-    "observacoes": "A voz domina a faixa (76% da energia na faixa da voz). A letra não foi transcrita porque o Whisper estava bloqueado; o texto parece latim ou pseudo-latim."
+    "observacoes": "A voz domina a faixa (76% da energia na faixa da voz). A letra não foi transcrita porque o Whisper estava bloqueado; o texto parece latim ou pseudo-latim.",
+    "ritmo": "Livre, sem batida: é canto. O detector oscila entre 90 e 140 BPM.",
+    "letra_status": "ininteligível"
   },
   {
     "arquivo": "loucura_1__thriller__atlasaudio.mp3",
@@ -324,8 +324,6 @@
     "voz": "sem voz",
     "letra": null,
     "letra_pt": null,
-    "letra_provavel": null,
-    "letra_provavel_pt": null,
     "instrumentos": [
       "drone grave/sub",
       "sintetizador e pads",
@@ -372,7 +370,9 @@
       "alguém percebe que está sendo seguido"
     ],
     "loudness_lufs": -19.0,
-    "observacoes": "Correção: soa mais como tensão do que como loucura, porque é estável e hipnótica, quase uma valsa sombria. Depois de 0:07 o volume fica constante (±1 dB): ótima para tocar por baixo da voz. O loop fica bom usando o trecho de 0:07 a 1:45."
+    "observacoes": "Correção: soa mais como tensão do que como loucura, porque é estável e hipnótica, quase uma valsa sombria. Depois de 0:07 o volume fica constante (±1 dB): ótima para tocar por baixo da voz. O loop fica bom usando o trecho de 0:07 a 1:45.",
+    "ritmo": "78 BPM em compasso ternário (3/4 ou 6/8), muito regular do começo ao fim. O pulso é discreto, quase uma valsa lenta e sombria.",
+    "letra_status": "instrumental"
   },
   {
     "arquivo": "loucura_2__horror-distorted__haruudu.mp3",
@@ -386,8 +386,6 @@
     "voz": "sem voz",
     "letra": null,
     "letra_pt": null,
-    "letra_provavel": null,
-    "letra_provavel_pt": null,
     "instrumentos": [
       "ruído distorcido",
       "drones graves/sub",
@@ -430,7 +428,9 @@
       "transformação em monstro (Beyonder fora de controle)"
     ],
     "loudness_lufs": -15.0,
-    "observacoes": "O clima de loucura está confirmado. As ondas de ruído com estouros a cada 10 s, aproximadamente, a tornam imprópria para tocar por baixo da voz. É curta (1:12) e não faz loop."
+    "observacoes": "O clima de loucura está confirmado. As ondas de ruído com estouros a cada 10 s, aproximadamente, a tornam imprópria para tocar por baixo da voz. É curta (1:12) e não faz loop.",
+    "ritmo": "Sem compasso. Ondas de ruído com estouros a cada 10 s, aproximadamente (0:17, 0:28, 0:38, 0:47, 0:50), ficando mais rápidas depois de 0:55.",
+    "letra_status": "instrumental"
   },
   {
     "arquivo": "medo_1__echoes-of-fear__epicmotionsounds.mp3",
@@ -444,8 +444,6 @@
     "voz": "sem voz clara",
     "letra": null,
     "letra_pt": null,
-    "letra_provavel": null,
-    "letra_provavel_pt": null,
     "instrumentos": [
       "drones",
       "notas sustentadas de cordas/sintetizador",
@@ -493,7 +491,9 @@
       "criatura se aproximando (o impacto de 1:41 marca a aparição)"
     ],
     "loudness_lufs": -14.3,
-    "observacoes": "Os primeiros 1:40 sozinhos dariam uma ótima trilha de medo por baixo da voz. A segunda metade é de \"só trilha\". O app pode cortar a faixa em dois trechos."
+    "observacoes": "Os primeiros 1:40 sozinhos dariam uma ótima trilha de medo por baixo da voz. A segunda metade é de \"só trilha\". O app pode cortar a faixa em dois trechos.",
+    "ritmo": "Sem pulso até 1:15 (só ecos e ondas). De 1:15 até o fim: 120 BPM (4/4) firme. Pausa total em 2:33–2:37 e retorno forte.",
+    "letra_status": "instrumental"
   },
   {
     "arquivo": "medo_2__horror-creepy__leberch.mp3",
@@ -507,8 +507,6 @@
     "voz": "sem voz",
     "letra": null,
     "letra_pt": null,
-    "letra_provavel": null,
-    "letra_provavel_pt": null,
     "instrumentos": [
       "piano (notas soltas, graves e médias)",
       "cordas sustentadas",
@@ -546,7 +544,9 @@
       "sala de autópsia ou necrotério"
     ],
     "loudness_lufs": -19.3,
-    "observacoes": "Os acordes de piano mais fortes funcionam como pequenos sustos. A partir de 1:15 fica bem mais calma e poderia tocar por baixo da voz. Começo e fim são muito diferentes, então não faz loop."
+    "observacoes": "Os acordes de piano mais fortes funcionam como pequenos sustos. A partir de 1:15 fica bem mais calma e poderia tocar por baixo da voz. Começo e fim são muito diferentes, então não faz loop.",
+    "ritmo": "Irregular: notas e acordes de piano soltos, sem batida estável (o detector varia entre 83 e 136).",
+    "letra_status": "instrumental"
   },
   {
     "arquivo": "medo_3__halloween-horror-bgm__pianocafe_kumi.mp3",
@@ -560,8 +560,6 @@
     "voz": "sem voz",
     "letra": null,
     "letra_pt": null,
-    "letra_provavel": null,
-    "letra_provavel_pt": null,
     "instrumentos": [
       "teclas brilhantes (caixinha de música, celesta ou cravo; provável)",
       "piano",
@@ -599,7 +597,9 @@
       "festa ou circo com algo errado por trás"
     ],
     "loudness_lufs": -15.9,
-    "observacoes": "Correção: soa mais como mistério ou assombração lúdica do que como medo, e é a mais \"leve\" do grupo. É curta (52 s) e o corte em 0:40 atrapalha o loop. Usando só o trecho 0:00–0:40, o loop pode funcionar."
+    "observacoes": "Correção: soa mais como mistério ou assombração lúdica do que como medo, e é a mais \"leve\" do grupo. É curta (52 s) e o corte em 0:40 atrapalha o loop. Usando só o trecho 0:00–0:40, o loop pode funcionar.",
+    "ritmo": "95 BPM (4/4) firme até 0:40. Depois só um drone, sem pulso.",
+    "letra_status": "instrumental"
   },
   {
     "arquivo": "sagrado_1__ambient-sacred__poshpony.mp3",
@@ -610,11 +610,9 @@
     "bpm": null,
     "compasso": "livre (ambiente)",
     "tom": "Dó menor",
-    "voz": "vozes/coral sem palavras em ondas suaves (faixas de formante a 2–3 kHz, por exemplo em 0:51)",
+    "voz": "vozes/coral sem palavras em ondas suaves (faixas de formante a 2–3 kHz, por exemplo em 0:51); sem palavras (confirmado pelo Whisper)",
     "letra": null,
     "letra_pt": null,
-    "letra_provavel": null,
-    "letra_provavel_pt": null,
     "instrumentos": [
       "pads",
       "coral sem palavras",
@@ -645,7 +643,9 @@
       "sonho com um lugar sagrado"
     ],
     "loudness_lufs": -15.1,
-    "observacoes": "É a melhor faixa sagrada para tocar por baixo da voz: longa (4:20), sem picos e grave. O coral é só textura, sem palavras. Faz loop com crossfade de 3 a 5 s."
+    "observacoes": "É a melhor faixa sagrada para tocar por baixo da voz: longa (4:20), sem picos e grave. O coral é só textura, sem palavras. Faz loop com crossfade de 3 a 5 s.",
+    "ritmo": "Livre (ambiente), sem batida.",
+    "letra_status": "sem palavras"
   },
   {
     "arquivo": "sagrado_2__divine-reverie__godsfavoritearts.mp3",
@@ -656,16 +656,15 @@
     "bpm": 120,
     "compasso": "ternário (3/4, valsa lenta)",
     "tom": "Mi menor (ou Sol maior)",
-    "voz": "sem voz",
-    "letra": null,
-    "letra_pt": null,
-    "letra_provavel": null,
-    "letra_provavel_pt": null,
+    "voz": "canto com letra em inglês (0:00–1:30), sobre uma divindade cósmica (Shiva, provável)",
+    "letra": "[0:00] Floating in the cosmic sea,\n[0:06] Shiva guides my destiny. (?)\n[0:12] With eyes of fire, crown of snakes,\n[0:18] In trance I dance, my soul awakes.\n[0:24] Infinite power, eternal grace,\n[0:30] Shiva's love I embraced. (?)\n[0:36] Lost in the rhythms of the universe,\n[0:41] I surrender to this cosmic thirst (?).\n[0:48] Is there a Shiva that's unseen? (?)\n[0:58] The destroyer, the creator… (final da frase incerto)\n[1:06] In temples adorned with flowers and sand,\n[1:12] the sacred fire that shines\n[1:18] as we present\n[1:24] love…\n[1:30–2:00] sem voz (só celesta)",
+    "letra_pt": "Flutuando no mar cósmico,\nShiva guia o meu destino.\nCom olhos de fogo e coroa de serpentes,\nem transe eu danço, minha alma desperta.\nPoder infinito, graça eterna,\no amor de Shiva eu abracei.\nPerdido nos ritmos do universo,\neu me entrego a esta sede cósmica.\nExiste um Shiva que não se vê?\nO destruidor, o criador…\nEm templos enfeitados com flores e areia,\no fogo sagrado que brilha\nenquanto oferecemos\namor…\n—",
     "instrumentos": [
+      "voz cantada",
       "piano/harpa em arpejos",
       "drone grave",
       "pads",
-      "celesta ou caixinha de música no final"
+      "celesta no final"
     ],
     "intensidade": [
       {
@@ -681,17 +680,19 @@
         "descricao": "final só com notas de celesta ou caixinha de música, muito baixo"
       }
     ],
-    "clima": "calma",
-    "clima_secundario": "sagrado",
-    "sob_a_voz": true,
+    "clima": "sagrado",
+    "clima_secundario": "horror cósmico",
+    "sob_a_voz": false,
     "loop_bom": false,
     "cenas": [
-      "amanhecer tranquilo numa casa simples",
-      "lembrança da família",
-      "descanso depois de um capítulo difícil"
+      "culto a um deus antigo ou pagão",
+      "ritual de invocação de uma entidade",
+      "visão de um deus que cria e destrói"
     ],
     "loudness_lufs": -18.2,
-    "observacoes": "É etérea e mais calma do que sagrada. O trecho 0:00–1:30 faz um loop bom. O final com celesta pode servir como transição."
+    "observacoes": "Correção: tem voz e letra (ver o campo letra), então não serve para tocar por baixo da voz da leitura. O trecho final 1:30–2:00, só com celesta, serve. O trecho 0:00–1:30 faz loop, mas tem voz.",
+    "ritmo": "120 BPM em compasso ternário (3/4), com arpejos contínuos. O pulso é suave, sentido no arpejo e não em percussão. A partir de 1:30 sobram notas soltas.",
+    "letra_status": "transcrita (inglês)"
   },
   {
     "arquivo": "sagrado_3__echoes-of-the-sacred__fonollosa.mp3",
@@ -702,11 +703,9 @@
     "bpm": 120,
     "compasso": "4/4 (pulso suave)",
     "tom": "Si menor",
-    "voz": "voz feminina solista sem palavras (vocalise de soprano, vibrato nítido em 0:26 e 1:44)",
+    "voz": "voz feminina solista sem palavras (vocalise de soprano, vibrato nítido em 0:26 e 1:44); sem palavras (confirmado pelo Whisper)",
     "letra": null,
     "letra_pt": null,
-    "letra_provavel": null,
-    "letra_provavel_pt": null,
     "instrumentos": [
       "voz feminina",
       "pads",
@@ -740,7 +739,9 @@
       "despedida de alguém que morreu"
     ],
     "loudness_lufs": -15.8,
-    "observacoes": "É bonita, mas a voz solista competiria com a voz da leitura. Fica melhor no modo \"só trilha\"."
+    "observacoes": "É bonita, mas a voz solista competiria com a voz da leitura. Fica melhor no modo \"só trilha\".",
+    "ritmo": "120 BPM (4/4) suave e muito estável do começo ao fim, sem percussão forte.",
+    "letra_status": "sem palavras"
   },
   {
     "arquivo": "sagrado_4__church-choir-organ__leberch.mp3",
@@ -751,11 +752,9 @@
     "bpm": null,
     "compasso": "livre (acordes sustentados)",
     "tom": "Lá♭ maior",
-    "voz": "coral sem palavras (provável), misturado ao órgão",
+    "voz": "coral sem palavras (provável), misturado ao órgão; sem palavras (confirmado pelo Whisper)",
     "letra": null,
     "letra_pt": null,
-    "letra_provavel": null,
-    "letra_provavel_pt": null,
     "instrumentos": [
       "órgão de tubos",
       "coral"
@@ -784,7 +783,9 @@
       "conversa com um bispo ou diácono"
     ],
     "loudness_lufs": -17.5,
-    "observacoes": "Curta (58 s), mas perfeitamente estável e com início e fim na mesma harmonia (correlação 0,94): é o loop mais fácil do conjunto. O coral se mistura ao órgão e funciona como um pad."
+    "observacoes": "Curta (58 s), mas perfeitamente estável e com início e fim na mesma harmonia (correlação 0,94): é o loop mais fácil do conjunto. O coral se mistura ao órgão e funciona como um pad.",
+    "ritmo": "Livre: acordes sustentados de órgão, sem batida.",
+    "letra_status": "sem palavras"
   },
   {
     "arquivo": "sagrado_5__gregorian-regina-caeli__nickpanek.mp3",
@@ -795,11 +796,9 @@
     "bpm": null,
     "compasso": "livre (cantochão)",
     "tom": "Sol menor (modal)",
-    "voz": "canto gregoriano com letra em latim: voz solista no início e coral a partir de 0:45, sobre um drone",
-    "letra": null,
-    "letra_pt": null,
-    "letra_provavel": "\"Regina caeli, laetare, alleluia. Quia quem meruisti portare, alleluia. Resurrexit, sicut dixit, alleluia. Ora pro nobis Deum, alleluia.\" (antífona mariana do tempo pascal). Deduzido do título.",
-    "letra_provavel_pt": "\"Rainha do céu, alegrai-vos, aleluia. Porque aquele que merecestes trazer em vosso seio, aleluia, ressuscitou como disse, aleluia. Rogai a Deus por nós, aleluia.\"",
+    "voz": "canto gregoriano em latim: antífona Regina Caeli + versículo + oração (transcrito)",
+    "letra": "[0:00] Regina caeli, laetare, alleluia.\n[0:12] Quia quem meruisti portare, alleluia.\n[0:23] Resurrexit sicut dixit, alleluia. Ora pro nobis Deum, alleluia.\n[0:44] Gaude et laetare, Virgo Maria, alleluia.\n[0:57] Quia surrexit Dominus vere, alleluia.\n[1:41] Deus, qui per resurrectionem Filii tui, Domini nostri Iesu Christi, mundum laetificare\n[2:11] dignatus es, praesta, quaesumus,\n[2:23] ut per eius Genitricem Virginem Mariam\n[2:36] perpetuae capiamus gaudia vitae.\n[2:47] Per eundem Christum Dominum nostrum. (Amen.)",
+    "letra_pt": "Rainha do céu, alegrai-vos, aleluia.\nPorque aquele que merecestes trazer em vosso seio, aleluia,\nressuscitou como disse, aleluia. Rogai a Deus por nós, aleluia.\nAlegrai-vos e exultai, Virgem Maria, aleluia.\nPorque o Senhor ressuscitou verdadeiramente, aleluia.\nÓ Deus, que pela ressurreição do vosso Filho, nosso Senhor Jesus Cristo, vos dignastes alegrar o mundo,\nconcedei-nos, vos pedimos,\nque, por sua Mãe, a Virgem Maria,\nalcancemos as alegrias da vida eterna.\nPelo mesmo Cristo, nosso Senhor. (Amém.)",
     "instrumentos": [
       "voz/coral",
       "drone ou órgão grave",
@@ -849,7 +848,9 @@
       "momento de esperança depois de uma morte"
     ],
     "loudness_lufs": -15.1,
-    "observacoes": "Tem letra em latim e por isso não serve para tocar por baixo da voz. A letra não foi transcrita (Whisper bloqueado)."
+    "observacoes": "Tem letra em latim e por isso não serve para tocar por baixo da voz. A letra não foi transcrita (Whisper bloqueado).",
+    "ritmo": "Livre: cantochão (ritmo das palavras), sem batida.",
+    "letra_status": "transcrita"
   },
   {
     "arquivo": "sagrado_6__hallelujah-gregorian__meditativetiger.mp3",
@@ -860,11 +861,9 @@
     "bpm": null,
     "compasso": "livre",
     "tom": "Fá♯ maior",
-    "voz": "provável canto masculino muito reverberado, afundado num drone (formantes fracos, vogais quase indistinguíveis)",
+    "voz": "provável canto masculino muito reverberado, afundado num drone (formantes fracos, vogais quase indistinguíveis); sem palavras (confirmado pelo Whisper)",
     "letra": null,
     "letra_pt": null,
-    "letra_provavel": "\"Alleluia\" (repetido), deduzido do título. Não confirmado.",
-    "letra_provavel_pt": "\"Aleluia\" (louvai a Deus)",
     "instrumentos": [
       "drone grave",
       "canto masculino (provável)",
@@ -895,7 +894,9 @@
       "sonho com um templo antigo"
     ],
     "loudness_lufs": -17.4,
-    "observacoes": "O canto é tão reverberado que funciona como textura. Por isso marquei que serve por baixo da voz, mas teste: se alguma palavra ficar audível, baixe o volume. É grave e escura, com clima de templo subterrâneo. Faz um bom loop (o timbre do início e do fim é muito parecido)."
+    "observacoes": "O canto é tão reverberado que funciona como textura. Por isso marquei que serve por baixo da voz, mas teste: se alguma palavra ficar audível, baixe o volume. É grave e escura, com clima de templo subterrâneo. Faz um bom loop (o timbre do início e do fim é muito parecido).",
+    "ritmo": "Livre: drone com canto, sem batida.",
+    "letra_status": "nenhuma palavra reconhecível"
   },
   {
     "arquivo": "solidao_1__lonely__the_mountain.mp3",
@@ -909,8 +910,6 @@
     "voz": "sem voz",
     "letra": null,
     "letra_pt": null,
-    "letra_provavel": null,
-    "letra_provavel_pt": null,
     "instrumentos": [
       "piano",
       "cordas/pads",
@@ -944,7 +943,9 @@
       "reflexão depois de perder alguém"
     ],
     "loudness_lufs": -22.3,
-    "observacoes": "Suave e baixa (LUFS −22). Funciona por baixo da voz. O começo e o fim têm densidades diferentes, então o loop precisa de um crossfade longo."
+    "observacoes": "Suave e baixa (LUFS −22). Funciona por baixo da voz. O começo e o fim têm densidades diferentes, então o loop precisa de um crossfade longo.",
+    "ritmo": "81 BPM (4/4), estável. O piano anda em colcheias (o detector dá 162, o dobro).",
+    "letra_status": "instrumental"
   },
   {
     "arquivo": "solidao_2__alone__tomomi_kato.mp3",
@@ -958,8 +959,6 @@
     "voz": "sem voz",
     "letra": null,
     "letra_pt": null,
-    "letra_provavel": null,
-    "letra_provavel_pt": null,
     "instrumentos": [
       "piano solo"
     ],
@@ -995,7 +994,9 @@
       "pausa entre arcos: o protagonista arrumando a vida"
     ],
     "loudness_lufs": -22.1,
-    "observacoes": "Piano solo, longo (5:08) e baixo. Os picos são de expressão, não sustos, então funciona por baixo da voz. Em tom maior, soa mais nostálgica e calma do que desesperada."
+    "observacoes": "Piano solo, longo (5:08) e baixo. Os picos são de expressão, não sustos, então funciona por baixo da voz. Em tom maior, soa mais nostálgica e calma do que desesperada.",
+    "ritmo": "Rubato: o piano solo acelera e desacelera livremente (entre ~100 e ~136). Não segue batida fixa.",
+    "letra_status": "instrumental"
   },
   {
     "arquivo": "tensao_1__seize-them__helamangile.mp3",
@@ -1006,11 +1007,9 @@
     "bpm": 96,
     "compasso": "4/4 (binário)",
     "tom": "pouco tonal (drone; Lá menor/Fá)",
-    "voz": "textura com formantes no início (0:20–1:30) que pode ser coro sintético; vibrato por volta de 4:20",
+    "voz": "textura com formantes no início (0:20–1:30) que pode ser coro sintético; vibrato por volta de 4:20; sem palavras (confirmado pelo Whisper)",
     "letra": null,
     "letra_pt": null,
-    "letra_provavel": null,
-    "letra_provavel_pt": null,
     "instrumentos": [
       "drones graves/sub",
       "pads sintéticos",
@@ -1057,7 +1056,9 @@
       "investigação metódica de pistas"
     ],
     "loudness_lufs": -22.1,
-    "observacoes": "Longa (9:12) e constante: é a melhor faixa de tensão por baixo da voz. Os picos são graduais. Começo e fim têm timbre parecido, então faz loop."
+    "observacoes": "Longa (9:12) e constante: é a melhor faixa de tensão por baixo da voz. Os picos são graduais. Começo e fim têm timbre parecido, então faz loop.",
+    "ritmo": "Pulsação grave muito fraca em ~96 BPM, constante por 9 minutos. Na prática não se sente batida, só um latejar.",
+    "letra_status": "sem palavras"
   },
   {
     "arquivo": "tristeza_1__cinematic-sad-piano__ludosoundx.mp3",
@@ -1071,8 +1072,6 @@
     "voz": "sem voz",
     "letra": null,
     "letra_pt": null,
-    "letra_provavel": null,
-    "letra_provavel_pt": null,
     "instrumentos": [
       "piano",
       "cordas/pads (a partir de 0:38)"
@@ -1105,6 +1104,8 @@
       "memória de alguém que morreu"
     ],
     "loudness_lufs": -18.6,
-    "observacoes": "É muito estável (dinâmica de 3,7 dB), o que a deixa perfeita para tocar por baixo da voz. O loop fica bom cortando o fade final (usar 0:00–1:38)."
+    "observacoes": "É muito estável (dinâmica de 3,7 dB), o que a deixa perfeita para tocar por baixo da voz. O loop fica bom cortando o fade final (usar 0:00–1:38).",
+    "ritmo": "99 BPM (4/4) muito estável. O piano faz notas rápidas (4 a 5 por segundo) e o pulso fica mais claro depois de 0:45.",
+    "letra_status": "instrumental"
   }
 ]
