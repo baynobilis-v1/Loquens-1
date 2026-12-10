@@ -25,7 +25,7 @@ Cada faixa tem duas partes: **ritmo** (andamento, compasso, onde há batida) e *
 | sagrado_3 | 120 | 4/4 | firme | sem palavras |
 | sagrado_4 | — | livre | livre | ⏳ em transcrição |
 | sagrado_5 | — | livre | livre (cantochão) | transcrita |
-| sagrado_6 | — | livre | livre | ⏳ em transcrição |
+| sagrado_6 | — | livre | livre | nenhuma palavra reconhecível |
 | solidao_1 | 81 | 4/4 | firme | instrumental |
 | solidao_2 | 66 | livre/rubato | rubato | instrumental |
 | tensao_1 | 96 | 4/4 | quase nenhum | ⏳ em transcrição |
@@ -142,7 +142,7 @@ Cada faixa tem duas partes: **ritmo** (andamento, compasso, onde há batida) e *
 ## sagrado_6 · Hallelujah Gregorian
 **Ritmo:** Livre: drone com canto, sem batida.
 
-**Letra:** ⏳ transcrição em andamento. Voz detectada: provável canto masculino muito reverberado, afundado num drone (formantes fracos, vogais quase indistinguíveis).
+**Letra (nenhuma palavra reconhecível):** Nos primeiros 1:30 o Whisper não encontrou nenhuma palavra. Depois disso ele repetiu "Amen" de segundo em segundo, mas com 86–97% de probabilidade de não haver fala: é alucinação, descartada. O canto (se existe) está afundado no drone e na reverberação, e nenhuma palavra se distingue. Isso confirma que a faixa pode tocar por baixo da voz da leitura. O "Alleluia" do título não aparece de forma audível.
 
 ## solidao_1 · Lonely
 **Ritmo:** **81 BPM** (4/4), estável. O piano anda em colcheias (o detector dá 162, o dobro).
