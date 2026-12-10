@@ -1,0 +1,146 @@
+# Letra e ritmo da trilha do Loquens
+
+Cada faixa tem duas partes: **ritmo** (andamento, compasso, onde há batida) e **letra** (transcrita com o Whisper, modelo *medium*).
+
+- **Pulso firme**: dá para marcar a batida com o pé.
+- **Pulso fraco**: dá para sentir o ritmo, mas a batida é discreta.
+- **Livre**: não há batida, só acordes, canto ou texturas.
+
+## Tabela rápida
+
+| Faixa | BPM | Compasso | Pulso | Voz / letra |
+|---|---|---|---|---|
+| epico_1 | — | livre | livre | ⏳ em transcrição |
+| epico_2 | 132 | 4/4 | firme (a partir de 1:00) | instrumental |
+| epico_3 | 120 | 4/4 | firme | ⏳ em transcrição |
+| epico_4 | 100 | 4/4 | fraco (a partir de 1:15) | ⏳ em transcrição |
+| epico_5 | — | livre | livre | ininteligível |
+| loucura_1 | 78 | ternário | fraco, regular | instrumental |
+| loucura_2 | — | livre | livre (ondas) | instrumental |
+| medo_1 | 120 | 4/4 | firme (a partir de 1:15) | instrumental |
+| medo_2 | — | irregular | irregular | instrumental |
+| medo_3 | 95 | 4/4 | firme (até 0:40) | instrumental |
+| sagrado_1 | — | livre | livre | ⏳ em transcrição |
+| sagrado_2 | 120 | ternário | suave | instrumental |
+| sagrado_3 | 120 | 4/4 | firme | ⏳ em transcrição |
+| sagrado_4 | — | livre | livre | ⏳ em transcrição |
+| sagrado_5 | — | livre | livre (cantochão) | transcrita |
+| sagrado_6 | — | livre | livre | ⏳ em transcrição |
+| solidao_1 | 81 | 4/4 | firme | instrumental |
+| solidao_2 | 66 | livre/rubato | rubato | instrumental |
+| tensao_1 | 96 | 4/4 | quase nenhum | ⏳ em transcrição |
+| tristeza_1 | 98 | 4/4 | firme | instrumental |
+
+## epico_1 · Sacred Cinematic Choir
+**Ritmo:** Sem pulso: o tempo é livre, e o coral e as cordas andam em acordes longos. O detector oscila entre 115 e 170 BPM, sinal de que não há batida.
+
+**Letra:** ⏳ transcrição em andamento. Voz detectada: coral sem palavras + voz solista aguda com vibrato e glissandos (aprox. 0:25 e 1:43).
+
+## epico_2 · Divine Horizon
+**Ritmo:** Sem pulso até 0:45. A partir de 1:00 firma em **132 BPM** (4/4), com pulso mais forte entre 1:15 e 3:10. A batida some no final (3:15).
+
+**Letra:** instrumental, sem voz.
+
+## epico_3 · Noctis Triumphus
+**Ritmo:** **120 BPM** (4/4) firme a partir de 0:30, com ostinato de tambores e cordas. O trecho mais denso fica entre 1:30 e 2:00 (5 a 6 ataques por segundo). Entre 2:00 e 2:15 a batida fica mais rala e volta em seguida. É a faixa mais rítmica do conjunto.
+
+**Letra:** ⏳ transcrição em andamento. Voz detectada: coral (provável, a partir de 1:30); sílabas latinas não transcritas.
+
+## epico_4 · Lux Aeterna
+**Ritmo:** Sem pulso até 1:15. Depois, **~100 BPM** (4/4) com pulso fraco a médio, mais claro entre 3:30 e 3:50.
+
+**Letra:** ⏳ transcrição em andamento. Voz detectada: coral (as faixas de formante cantado são fortes); letra não transcrita.
+
+## epico_5 · Epic Gregorian Choir
+**Ritmo:** Livre, sem batida: é canto. O detector oscila entre 90 e 140 BPM.
+
+**Letra (ininteligível):** O Whisper detectou latim, mas só devolveu fragmentos sem sentido ("O Christ" repetido, sílabas soltas). O coral provavelmente canta **pseudo-latim** ou sílabas sem texto real.
+
+## loucura_1 · Thriller
+**Ritmo:** **78 BPM** em compasso ternário (3/4 ou 6/8), muito regular do começo ao fim. O pulso é discreto, quase uma valsa lenta e sombria.
+
+**Letra:** instrumental, sem voz.
+
+## loucura_2 · Horror Distorted
+**Ritmo:** Sem compasso. Ondas de ruído com estouros a cada 10 s, aproximadamente (0:17, 0:28, 0:38, 0:47, 0:50), ficando mais rápidas depois de 0:55.
+
+**Letra:** instrumental, sem voz.
+
+## medo_1 · Echoes of Fear
+**Ritmo:** Sem pulso até 1:15 (só ecos e ondas). De 1:15 até o fim: **120 BPM** (4/4) firme. Pausa total em 2:33–2:37 e retorno forte.
+
+**Letra:** instrumental, sem voz.
+
+## medo_2 · Horror Creepy
+**Ritmo:** Irregular: notas e acordes de piano soltos, sem batida estável (o detector varia entre 83 e 136).
+
+**Letra:** instrumental, sem voz.
+
+## medo_3 · Halloween Horror BGM
+**Ritmo:** **95 BPM** (4/4) firme até 0:40. Depois só um drone, sem pulso.
+
+**Letra:** instrumental, sem voz.
+
+## sagrado_1 · Ambient Sacred
+**Ritmo:** Livre (ambiente), sem batida.
+
+**Letra:** ⏳ transcrição em andamento. Voz detectada: vozes/coral sem palavras em ondas suaves (faixas de formante a 2–3 kHz, por exemplo em 0:51).
+
+## sagrado_2 · Divine Reverie
+**Ritmo:** **120 BPM** em compasso ternário (3/4), com arpejos contínuos. O pulso é suave, sentido no arpejo e não em percussão. A partir de 1:30 sobram notas soltas.
+
+**Letra:** instrumental, sem voz.
+
+## sagrado_3 · Echoes of the Sacred
+**Ritmo:** **120 BPM** (4/4) suave e muito estável do começo ao fim, sem percussão forte.
+
+**Letra:** ⏳ transcrição em andamento. Voz detectada: voz feminina solista sem palavras (vocalise de soprano, vibrato nítido em 0:26 e 1:44).
+
+## sagrado_4 · Church Choir Organ
+**Ritmo:** Livre: acordes sustentados de órgão, sem batida.
+
+**Letra:** ⏳ transcrição em andamento. Voz detectada: coral sem palavras (provável), misturado ao órgão.
+
+## sagrado_5 · Gregorian Regina Caeli
+**Ritmo:** Livre: cantochão (ritmo das palavras), sem batida.
+
+**Letra (transcrita):** Texto litúrgico: a antífona mariana *Regina Caeli* (tempo pascal), seguida do versículo *Gaude et laetare* e da oração *Deus, qui per resurrectionem*. O Whisper reconheceu o latim (com erros de grafia, corrigidos aqui). Entre 1:41 e 2:11 a transcrição falhou (repetiu "Deus" em loop); preenchi esse trecho com o texto oficial da oração.
+
+| Latim | Português |
+|---|---|
+| [0:00] Regina caeli, laetare, alleluia. | Rainha do céu, alegrai-vos, aleluia. |
+| [0:12] Quia quem meruisti portare, alleluia. | Porque aquele que merecestes trazer em vosso seio, aleluia, |
+| [0:23] Resurrexit sicut dixit, alleluia. Ora pro nobis Deum, alleluia. | ressuscitou como disse, aleluia. Rogai a Deus por nós, aleluia. |
+| [0:44] Gaude et laetare, Virgo Maria, alleluia. | Alegrai-vos e exultai, Virgem Maria, aleluia. |
+| [0:57] Quia surrexit Dominus vere, alleluia. | Porque o Senhor ressuscitou verdadeiramente, aleluia. |
+| [1:41] Deus, qui per resurrectionem Filii tui, Domini nostri Iesu Christi, mundum laetificare | Ó Deus, que pela ressurreição do vosso Filho, nosso Senhor Jesus Cristo, vos dignastes alegrar o mundo, |
+| [2:11] dignatus es, praesta, quaesumus, | concedei-nos, vos pedimos, |
+| [2:23] ut per eius Genitricem Virginem Mariam | que, por sua Mãe, a Virgem Maria, |
+| [2:36] perpetuae capiamus gaudia vitae. | alcancemos as alegrias da vida eterna. |
+| [2:47] Per eundem Christum Dominum nostrum. (Amen.) | Pelo mesmo Cristo, nosso Senhor. (Amém.) |
+
+## sagrado_6 · Hallelujah Gregorian
+**Ritmo:** Livre: drone com canto, sem batida.
+
+**Letra:** ⏳ transcrição em andamento. Voz detectada: provável canto masculino muito reverberado, afundado num drone (formantes fracos, vogais quase indistinguíveis).
+
+## solidao_1 · Lonely
+**Ritmo:** **81 BPM** (4/4), estável. O piano anda em colcheias (o detector dá 162, o dobro).
+
+**Letra:** instrumental, sem voz.
+
+## solidao_2 · Alone
+**Ritmo:** Rubato: o piano solo acelera e desacelera livremente (entre ~100 e ~136). Não segue batida fixa.
+
+**Letra:** instrumental, sem voz.
+
+## tensao_1 · Seize Them
+**Ritmo:** Pulsação grave muito fraca em ~96 BPM, constante por 9 minutos. Na prática não se sente batida, só um latejar.
+
+**Letra:** ⏳ transcrição em andamento. Voz detectada: textura com formantes no início (0:20–1:30) que pode ser coro sintético; vibrato por volta de 4:20.
+
+## tristeza_1 · Cinematic Sad Piano
+**Ritmo:** **99 BPM** (4/4) muito estável. O piano faz notas rápidas (4 a 5 por segundo) e o pulso fica mais claro depois de 0:45.
+
+**Letra:** instrumental, sem voz.
+
