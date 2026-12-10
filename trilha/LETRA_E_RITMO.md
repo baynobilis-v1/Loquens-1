@@ -20,7 +20,7 @@ Cada faixa tem duas partes: **ritmo** (andamento, compasso, onde há batida) e *
 | medo_1 | 120 | 4/4 | firme (a partir de 1:15) | instrumental |
 | medo_2 | — | irregular | irregular | instrumental |
 | medo_3 | 95 | 4/4 | firme (até 0:40) | instrumental |
-| sagrado_1 | — | livre | livre | ⏳ em transcrição |
+| sagrado_1 | — | livre | livre | sem palavras |
 | sagrado_2 | 120 | ternário | suave | instrumental |
 | sagrado_3 | 120 | 4/4 | firme | sem palavras |
 | sagrado_4 | — | livre | livre | sem palavras |
@@ -131,7 +131,7 @@ Cada faixa tem duas partes: **ritmo** (andamento, compasso, onde há batida) e *
 ## sagrado_1 · Ambient Sacred
 **Ritmo:** Livre (ambiente), sem batida.
 
-**Letra:** ⏳ transcrição em andamento. Voz detectada: vozes/coral sem palavras em ondas suaves (faixas de formante a 2–3 kHz, por exemplo em 0:51).
+**Letra (sem palavras):** As vozes são textura, sem texto. O Whisper produziu "Lord, I love you" repetido e palavras soltas entre 0:30 e 1:25, mas com 80–88% de probabilidade de não haver fala: é alucinação, descartada. Do resto da faixa não saiu nada. Pode tocar por baixo da voz da leitura.
 
 ## sagrado_2 · Divine Reverie
 **Ritmo:** **120 BPM** em compasso ternário (3/4), com arpejos contínuos. O pulso é suave, sentido no arpejo e não em percussão. A partir de 1:30 sobram notas soltas.
