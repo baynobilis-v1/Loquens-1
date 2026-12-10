@@ -1,0 +1,1110 @@
+[
+  {
+    "arquivo": "epico_1__sacred-cinematic-choir__fluxsound.mp3",
+    "titulo": "Sacred Cinematic Choir",
+    "autor": "fluxsound",
+    "duracao": "2:10",
+    "duracao_s": 129.6,
+    "bpm": null,
+    "compasso": "livre (sem pulso marcado)",
+    "tom": "Dó menor",
+    "voz": "coral sem palavras + voz solista aguda com vibrato e glissandos (aprox. 0:25 e 1:43)",
+    "letra": null,
+    "letra_pt": null,
+    "letra_provavel": null,
+    "letra_provavel_pt": null,
+    "instrumentos": [
+      "coral",
+      "voz solista",
+      "cordas",
+      "metais graves (provável)",
+      "drones/pads"
+    ],
+    "intensidade": [
+      {
+        "tempo": "0:00",
+        "descricao": "começa cheio de imediato, sem introdução"
+      },
+      {
+        "tempo": "0:00–0:55",
+        "descricao": "parede de coral e cordas, volume alto e constante"
+      },
+      {
+        "tempo": "0:55–1:05",
+        "descricao": "respiro: queda forte de volume"
+      },
+      {
+        "tempo": "1:14",
+        "descricao": "corte curto e reentrada súbita"
+      },
+      {
+        "tempo": "1:15–1:55",
+        "descricao": "pico, a parte mais densa (voz solista por cima em 1:43)"
+      },
+      {
+        "tempo": "2:00–2:10",
+        "descricao": "some em fade"
+      }
+    ],
+    "clima": "épico",
+    "clima_secundario": "sagrado",
+    "sob_a_voz": false,
+    "loop_bom": false,
+    "cenas": [
+      "revelação divina: o protagonista enxerga uma divindade",
+      "consagração ou avanço de Sequência bem-sucedido",
+      "clímax de batalha contra um ser de alta Sequência"
+    ],
+    "loudness_lufs": -11.2,
+    "observacoes": "Muito alta e comprimida (LUFS −11): é a mais alta do conjunto. Sem pulso de bateria. Só serve para o modo \"só trilha\"."
+  },
+  {
+    "arquivo": "epico_2__divine-horizon__megis-music.mp3",
+    "titulo": "Divine Horizon",
+    "autor": "megis-music",
+    "duracao": "3:39",
+    "duracao_s": 219.4,
+    "bpm": 132,
+    "compasso": "4/4 (pode ser sentido em meio tempo, 66)",
+    "tom": "Fá maior",
+    "voz": "sem voz clara; pode haver um pad de coral ao fundo",
+    "letra": null,
+    "letra_pt": null,
+    "letra_provavel": null,
+    "letra_provavel_pt": null,
+    "instrumentos": [
+      "orquestra (cordas)",
+      "metais",
+      "piano na introdução",
+      "percussão orquestral",
+      "pads"
+    ],
+    "intensidade": [
+      {
+        "tempo": "0:00–0:35",
+        "descricao": "introdução suave"
+      },
+      {
+        "tempo": "0:35–1:30",
+        "descricao": "crescimento gradual"
+      },
+      {
+        "tempo": "1:30",
+        "descricao": "corte curto e retomada"
+      },
+      {
+        "tempo": "1:33–2:30",
+        "descricao": "tema cheio com percussão"
+      },
+      {
+        "tempo": "2:32–2:38",
+        "descricao": "pausa quase em silêncio"
+      },
+      {
+        "tempo": "2:38–3:10",
+        "descricao": "pico (entra de repente, cerca de +20 dB)"
+      },
+      {
+        "tempo": "3:12–3:20",
+        "descricao": "nova pausa e retorno curto"
+      },
+      {
+        "tempo": "3:20–3:38",
+        "descricao": "final que vai sumindo"
+      }
+    ],
+    "clima": "épico",
+    "clima_secundario": "esperança",
+    "sob_a_voz": false,
+    "loop_bom": false,
+    "cenas": [
+      "amanhecer depois de uma noite de horror sobrevivida",
+      "vitória conquistada a duras penas e reencontro com aliados",
+      "vista de uma cidade ou catedral ao longe"
+    ],
+    "loudness_lufs": -12.9,
+    "observacoes": "Faixa heroica em tom maior, a mais esperançosa do conjunto. Tem cortes e reentradas bruscas (2:32 e 3:12)."
+  },
+  {
+    "arquivo": "epico_3__noctis-triumphus__g_parry0.mp3",
+    "titulo": "Noctis Triumphus",
+    "autor": "g_parry0",
+    "duracao": "3:02",
+    "duracao_s": 182.5,
+    "bpm": 120,
+    "compasso": "4/4",
+    "tom": "Fá menor",
+    "voz": "coral (provável, a partir de 1:30); sílabas latinas não transcritas",
+    "letra": null,
+    "letra_pt": null,
+    "letra_provavel": "Título em latim, \"Noctis Triumphus\" (\"Triunfo da Noite\"). Pode ser só o nome da faixa.",
+    "letra_provavel_pt": "Triunfo da Noite",
+    "instrumentos": [
+      "percussão (tambores, ostinato)",
+      "cordas em ostinato",
+      "metais",
+      "coral"
+    ],
+    "intensidade": [
+      {
+        "tempo": "0:00–0:05",
+        "descricao": "entrada rápida"
+      },
+      {
+        "tempo": "0:05–0:55",
+        "descricao": "ostinato de cordas e percussão em volume médio"
+      },
+      {
+        "tempo": "0:57",
+        "descricao": "sobe um degrau"
+      },
+      {
+        "tempo": "1:00–2:00",
+        "descricao": "pico, mais denso"
+      },
+      {
+        "tempo": "2:00–2:40",
+        "descricao": "recua para o nível médio"
+      },
+      {
+        "tempo": "2:40–2:58",
+        "descricao": "segundo pico"
+      },
+      {
+        "tempo": "3:00–3:02",
+        "descricao": "termina mais curto, sem fade longo"
+      }
+    ],
+    "clima": "ação",
+    "clima_secundario": "épico",
+    "sob_a_voz": false,
+    "loop_bom": true,
+    "cenas": [
+      "perseguição pelos telhados ou na névoa",
+      "luta contra um Beyonder inimigo",
+      "corrida contra o tempo para impedir um ritual"
+    ],
+    "loudness_lufs": -13.6,
+    "observacoes": "A única faixa de ação com pulso firme. Começo e fim têm harmonia muito parecida (correlação 0,96): faz um bom loop se o trecho começar em 0:05."
+  },
+  {
+    "arquivo": "epico_4__lux-aeterna__valerystarfell.mp3",
+    "titulo": "Lux Aeterna",
+    "autor": "valerystarfell",
+    "duracao": "3:55",
+    "duracao_s": 234.9,
+    "bpm": 100,
+    "compasso": "4/4",
+    "tom": "Mi♭ menor",
+    "voz": "coral (as faixas de formante cantado são fortes); letra não transcrita",
+    "letra": null,
+    "letra_pt": null,
+    "letra_provavel": "\"Lux aeterna luceat eis, Domine, cum sanctis tuis in aeternum, quia pius es. Requiem aeternam dona eis, Domine, et lux perpetua luceat eis.\" (Communio da Missa de Réquiem). Isto é deduzido do título; não foi confirmado ouvindo.",
+    "letra_provavel_pt": "\"Que a luz eterna brilhe para eles, Senhor, com os teus santos para sempre, porque és piedoso. Dá-lhes o descanso eterno, Senhor, e que a luz perpétua brilhe para eles.\"",
+    "instrumentos": [
+      "coral",
+      "cordas",
+      "percussão",
+      "pads/drones",
+      "sinos (provável)"
+    ],
+    "intensidade": [
+      {
+        "tempo": "0:00–0:18",
+        "descricao": "introdução com pad e coral suave"
+      },
+      {
+        "tempo": "0:18",
+        "descricao": "a percussão entra de repente (+25 dB em 1 s)"
+      },
+      {
+        "tempo": "0:20–2:00",
+        "descricao": "crescimento lento"
+      },
+      {
+        "tempo": "2:00–2:45",
+        "descricao": "platô, a parte mais forte"
+      },
+      {
+        "tempo": "2:45–3:10",
+        "descricao": "respiro"
+      },
+      {
+        "tempo": "3:15–3:45",
+        "descricao": "retorno forte"
+      },
+      {
+        "tempo": "3:50–3:55",
+        "descricao": "corte com fade curto"
+      }
+    ],
+    "clima": "sagrado",
+    "clima_secundario": "épico",
+    "sob_a_voz": false,
+    "loop_bom": false,
+    "cenas": [
+      "funeral de um Beyonder ou de alguém da igreja",
+      "vigília numa catedral da Deusa da Noite Eterna",
+      "momento de luto que vira determinação"
+    ],
+    "loudness_lufs": -16.0,
+    "observacoes": "Coral solene com pulso. O salto em 0:18 é brusco; ele só pode ficar por baixo da voz se cortar a faixa até os primeiros 0:18 e repetir esse trecho."
+  },
+  {
+    "arquivo": "epico_5__epic-gregorian-choir__vjgalaxy.mp3",
+    "titulo": "Epic Gregorian Choir",
+    "autor": "vjgalaxy",
+    "duracao": "2:11",
+    "duracao_s": 130.6,
+    "bpm": null,
+    "compasso": "livre (canto, sem pulso)",
+    "tom": "Fá menor (modal)",
+    "voz": "coral masculino em estilo gregoriano, com melismas (aprox. 1:05); uma voz aguda com vibrato aparece por volta de 1:44",
+    "letra": null,
+    "letra_pt": null,
+    "letra_provavel": null,
+    "letra_provavel_pt": null,
+    "instrumentos": [
+      "coral",
+      "pads",
+      "cordas graves",
+      "percussão leve (impactos)"
+    ],
+    "intensidade": [
+      {
+        "tempo": "0:00–0:12",
+        "descricao": "o coral começa forte"
+      },
+      {
+        "tempo": "0:13–0:17",
+        "descricao": "queda quase até o silêncio"
+      },
+      {
+        "tempo": "0:18–0:40",
+        "descricao": "o coral volta, médio"
+      },
+      {
+        "tempo": "0:40–1:05",
+        "descricao": "pico, com linhas de canto subindo"
+      },
+      {
+        "tempo": "1:05–1:50",
+        "descricao": "alto e estável"
+      },
+      {
+        "tempo": "1:50–2:05",
+        "descricao": "ainda alto"
+      },
+      {
+        "tempo": "2:05–2:10",
+        "descricao": "some"
+      }
+    ],
+    "clima": "sagrado",
+    "clima_secundario": "épico",
+    "sob_a_voz": false,
+    "loop_bom": false,
+    "cenas": [
+      "entrada numa catedral durante a missa",
+      "procissão ou ritual da Igreja",
+      "revelação de um segredo da igreja"
+    ],
+    "loudness_lufs": -15.2,
+    "observacoes": "A voz domina a faixa (76% da energia na faixa da voz). A letra não foi transcrita porque o Whisper estava bloqueado; o texto parece latim ou pseudo-latim."
+  },
+  {
+    "arquivo": "loucura_1__thriller__atlasaudio.mp3",
+    "titulo": "Thriller",
+    "autor": "atlasaudio",
+    "duracao": "1:51",
+    "duracao_s": 110.6,
+    "bpm": 78,
+    "compasso": "ternário (3/4 ou 6/8), pulso muito regular",
+    "tom": "Lá menor (ambíguo com Ré menor)",
+    "voz": "sem voz",
+    "letra": null,
+    "letra_pt": null,
+    "letra_provavel": null,
+    "letra_provavel_pt": null,
+    "instrumentos": [
+      "drone grave/sub",
+      "sintetizador e pads",
+      "cordas sustentadas (provável)",
+      "pulso grave"
+    ],
+    "intensidade": [
+      {
+        "tempo": "0:00–0:06",
+        "descricao": "só um drone baixo"
+      },
+      {
+        "tempo": "0:06",
+        "descricao": "o baixo entra de repente (+18 dB)"
+      },
+      {
+        "tempo": "0:18",
+        "descricao": "entra a camada aguda"
+      },
+      {
+        "tempo": "0:50–1:05",
+        "descricao": "fica mais brilhante (pico de tensão)"
+      },
+      {
+        "tempo": "1:05–1:45",
+        "descricao": "constante"
+      },
+      {
+        "tempo": "1:45",
+        "descricao": "corte abrupto para um nível baixo"
+      },
+      {
+        "tempo": "1:46–1:50",
+        "descricao": "fade"
+      }
+    ],
+    "clima": "tensão",
+    "clima_secundario": "loucura",
+    "sob_a_voz": true,
+    "loop_bom": true,
+    "cenas": [
+      "investigação de um caso estranho no bairro pobre",
+      "espera nervosa antes de um encontro secreto",
+      "alguém percebe que está sendo seguido"
+    ],
+    "loudness_lufs": -19.0,
+    "observacoes": "Correção: soa mais como tensão do que como loucura, porque é estável e hipnótica, quase uma valsa sombria. Depois de 0:07 o volume fica constante (±1 dB): ótima para tocar por baixo da voz. O loop fica bom usando o trecho de 0:07 a 1:45."
+  },
+  {
+    "arquivo": "loucura_2__horror-distorted__haruudu.mp3",
+    "titulo": "Horror Distorted",
+    "autor": "haruudu",
+    "duracao": "1:12",
+    "duracao_s": 72.3,
+    "bpm": null,
+    "compasso": "livre",
+    "tom": "sem centro tonal claro (o detector oscila entre Dó maior e Dó menor)",
+    "voz": "sem voz",
+    "letra": null,
+    "letra_pt": null,
+    "letra_provavel": null,
+    "letra_provavel_pt": null,
+    "instrumentos": [
+      "ruído distorcido",
+      "drones graves/sub",
+      "impactos",
+      "risers (crescendos de ruído)"
+    ],
+    "intensidade": [
+      {
+        "tempo": "0:00–0:12",
+        "descricao": "primeira onda de ruído crescendo"
+      },
+      {
+        "tempo": "0:13–0:16",
+        "descricao": "queda"
+      },
+      {
+        "tempo": "0:17",
+        "descricao": "estouro súbito (+32 dB)"
+      },
+      {
+        "tempo": "0:28 / 0:38 / 0:47 / 0:50",
+        "descricao": "novos estouros a cada 10 s, aproximadamente"
+      },
+      {
+        "tempo": "0:55–1:10",
+        "descricao": "ondas mais curtas e rápidas"
+      },
+      {
+        "tempo": "1:10–1:12",
+        "descricao": "corta"
+      }
+    ],
+    "clima": "loucura",
+    "clima_secundario": "horror cósmico",
+    "sob_a_voz": false,
+    "loop_bom": false,
+    "cenas": [
+      "perda de controle: o protagonista começa a enlouquecer",
+      "contato com um conhecimento proibido",
+      "transformação em monstro (Beyonder fora de controle)"
+    ],
+    "loudness_lufs": -15.0,
+    "observacoes": "O clima de loucura está confirmado. As ondas de ruído com estouros a cada 10 s, aproximadamente, a tornam imprópria para tocar por baixo da voz. É curta (1:12) e não faz loop."
+  },
+  {
+    "arquivo": "medo_1__echoes-of-fear__epicmotionsounds.mp3",
+    "titulo": "Echoes of Fear",
+    "autor": "epicmotionsounds",
+    "duracao": "3:15",
+    "duracao_s": 194.9,
+    "bpm": 120,
+    "compasso": "4/4 (o pulso aparece na segunda metade)",
+    "tom": "Dó menor",
+    "voz": "sem voz clara",
+    "letra": null,
+    "letra_pt": null,
+    "letra_provavel": null,
+    "letra_provavel_pt": null,
+    "instrumentos": [
+      "drones",
+      "notas sustentadas de cordas/sintetizador",
+      "whooshes e risers",
+      "impactos",
+      "percussão em ostinato (a partir de 1:42)"
+    ],
+    "intensidade": [
+      {
+        "tempo": "0:00–1:40",
+        "descricao": "atmosfera sombria com ondas de ruído (ecos) a cada 10 s, aproximadamente, em volume médio"
+      },
+      {
+        "tempo": "1:41",
+        "descricao": "impacto forte (+17 dB)"
+      },
+      {
+        "tempo": "1:42–2:32",
+        "descricao": "pulso de percussão, a tensão cresce"
+      },
+      {
+        "tempo": "2:33–2:37",
+        "descricao": "silêncio (pausa dramática)"
+      },
+      {
+        "tempo": "2:38",
+        "descricao": "volta forte (+22 dB)"
+      },
+      {
+        "tempo": "2:38–3:15",
+        "descricao": "pico até o fim"
+      },
+      {
+        "tempo": "3:15",
+        "descricao": "termina sem fade longo"
+      }
+    ],
+    "clima": "medo",
+    "clima_secundario": "tensão",
+    "sob_a_voz": false,
+    "loop_bom": false,
+    "cenas": [
+      "caminhar sozinho pela névoa sabendo que algo está ali",
+      "descoberta de um corpo ou de uma cena de ritual",
+      "criatura se aproximando (o impacto de 1:41 marca a aparição)"
+    ],
+    "loudness_lufs": -14.3,
+    "observacoes": "Os primeiros 1:40 sozinhos dariam uma ótima trilha de medo por baixo da voz. A segunda metade é de \"só trilha\". O app pode cortar a faixa em dois trechos."
+  },
+  {
+    "arquivo": "medo_2__horror-creepy__leberch.mp3",
+    "titulo": "Horror Creepy",
+    "autor": "leberch",
+    "duracao": "1:47",
+    "duracao_s": 106.6,
+    "bpm": null,
+    "compasso": "irregular (~108 detectado, confiança baixa)",
+    "tom": "pouco tonal/cromático (o detector dá Fá maior com confiança baixa)",
+    "voz": "sem voz",
+    "letra": null,
+    "letra_pt": null,
+    "letra_provavel": null,
+    "letra_provavel_pt": null,
+    "instrumentos": [
+      "piano (notas soltas, graves e médias)",
+      "cordas sustentadas",
+      "pads"
+    ],
+    "intensidade": [
+      {
+        "tempo": "0:00–0:55",
+        "descricao": "notas de piano esparsas com sustentação, volume médio"
+      },
+      {
+        "tempo": "0:23 / 0:31 / 0:52",
+        "descricao": "acordes de piano mais fortes (pequenos sustos, +12 a +17 dB)"
+      },
+      {
+        "tempo": "0:55–1:13",
+        "descricao": "a parte mais cheia"
+      },
+      {
+        "tempo": "1:15–1:45",
+        "descricao": "fica mais vazia e baixa, com notas isoladas"
+      },
+      {
+        "tempo": "1:45–1:47",
+        "descricao": "some"
+      }
+    ],
+    "clima": "medo",
+    "clima_secundario": "mistério",
+    "sob_a_voz": false,
+    "loop_bom": false,
+    "cenas": [
+      "casa abandonada ou mansão vitoriana à noite",
+      "leitura de um diário perturbador",
+      "sala de autópsia ou necrotério"
+    ],
+    "loudness_lufs": -19.3,
+    "observacoes": "Os acordes de piano mais fortes funcionam como pequenos sustos. A partir de 1:15 fica bem mais calma e poderia tocar por baixo da voz. Começo e fim são muito diferentes, então não faz loop."
+  },
+  {
+    "arquivo": "medo_3__halloween-horror-bgm__pianocafe_kumi.mp3",
+    "titulo": "Halloween Horror BGM",
+    "autor": "pianocafe_kumi",
+    "duracao": "0:52",
+    "duracao_s": 52.0,
+    "bpm": 95,
+    "compasso": "4/4",
+    "tom": "Dó♯ (ambíguo entre maior e menor)",
+    "voz": "sem voz",
+    "letra": null,
+    "letra_pt": null,
+    "letra_provavel": null,
+    "letra_provavel_pt": null,
+    "instrumentos": [
+      "teclas brilhantes (caixinha de música, celesta ou cravo; provável)",
+      "piano",
+      "cordas/pads"
+    ],
+    "intensidade": [
+      {
+        "tempo": "0:00–0:10",
+        "descricao": "figura repetida em notas agudas e rápidas"
+      },
+      {
+        "tempo": "0:10",
+        "descricao": "entra uma segunda camada"
+      },
+      {
+        "tempo": "0:20–0:40",
+        "descricao": "mais cheia e brilhante (pico)"
+      },
+      {
+        "tempo": "0:40",
+        "descricao": "corte abrupto: sobra só um drone grave"
+      },
+      {
+        "tempo": "0:41–0:52",
+        "descricao": "drone baixo até o fim"
+      }
+    ],
+    "clima": "mistério",
+    "clima_secundario": "medo",
+    "sob_a_voz": false,
+    "loop_bom": false,
+    "cenas": [
+      "loja de antiguidades ou objeto amaldiçoado",
+      "boneca, autômato ou caixinha de música que toca sozinha",
+      "festa ou circo com algo errado por trás"
+    ],
+    "loudness_lufs": -15.9,
+    "observacoes": "Correção: soa mais como mistério ou assombração lúdica do que como medo, e é a mais \"leve\" do grupo. É curta (52 s) e o corte em 0:40 atrapalha o loop. Usando só o trecho 0:00–0:40, o loop pode funcionar."
+  },
+  {
+    "arquivo": "sagrado_1__ambient-sacred__poshpony.mp3",
+    "titulo": "Ambient Sacred",
+    "autor": "poshpony",
+    "duracao": "4:20",
+    "duracao_s": 260.0,
+    "bpm": null,
+    "compasso": "livre (ambiente)",
+    "tom": "Dó menor",
+    "voz": "vozes/coral sem palavras em ondas suaves (faixas de formante a 2–3 kHz, por exemplo em 0:51)",
+    "letra": null,
+    "letra_pt": null,
+    "letra_provavel": null,
+    "letra_provavel_pt": null,
+    "instrumentos": [
+      "pads",
+      "coral sem palavras",
+      "drone grave",
+      "sinos ou efeitos suaves (provável)"
+    ],
+    "intensidade": [
+      {
+        "tempo": "0:00–0:10",
+        "descricao": "fade-in curto"
+      },
+      {
+        "tempo": "0:10–4:15",
+        "descricao": "ondas suaves e constantes, sem pico real (variação de ±3 dB)"
+      },
+      {
+        "tempo": "4:15–4:20",
+        "descricao": "some"
+      }
+    ],
+    "clima": "sagrado",
+    "clima_secundario": "calma",
+    "sob_a_voz": true,
+    "loop_bom": true,
+    "cenas": [
+      "oração silenciosa numa capela vazia",
+      "meditação ou ritual de Ascensão em calma",
+      "sonho com um lugar sagrado"
+    ],
+    "loudness_lufs": -15.1,
+    "observacoes": "É a melhor faixa sagrada para tocar por baixo da voz: longa (4:20), sem picos e grave. O coral é só textura, sem palavras. Faz loop com crossfade de 3 a 5 s."
+  },
+  {
+    "arquivo": "sagrado_2__divine-reverie__godsfavoritearts.mp3",
+    "titulo": "Divine Reverie",
+    "autor": "godsfavoritearts",
+    "duracao": "2:00",
+    "duracao_s": 120.0,
+    "bpm": 120,
+    "compasso": "ternário (3/4, valsa lenta)",
+    "tom": "Mi menor (ou Sol maior)",
+    "voz": "sem voz",
+    "letra": null,
+    "letra_pt": null,
+    "letra_provavel": null,
+    "letra_provavel_pt": null,
+    "instrumentos": [
+      "piano/harpa em arpejos",
+      "drone grave",
+      "pads",
+      "celesta ou caixinha de música no final"
+    ],
+    "intensidade": [
+      {
+        "tempo": "0:00–1:30",
+        "descricao": "arpejos constantes em volume estável"
+      },
+      {
+        "tempo": "1:30–1:37",
+        "descricao": "cai"
+      },
+      {
+        "tempo": "1:38–2:00",
+        "descricao": "final só com notas de celesta ou caixinha de música, muito baixo"
+      }
+    ],
+    "clima": "calma",
+    "clima_secundario": "sagrado",
+    "sob_a_voz": true,
+    "loop_bom": false,
+    "cenas": [
+      "amanhecer tranquilo numa casa simples",
+      "lembrança da família",
+      "descanso depois de um capítulo difícil"
+    ],
+    "loudness_lufs": -18.2,
+    "observacoes": "É etérea e mais calma do que sagrada. O trecho 0:00–1:30 faz um loop bom. O final com celesta pode servir como transição."
+  },
+  {
+    "arquivo": "sagrado_3__echoes-of-the-sacred__fonollosa.mp3",
+    "titulo": "Echoes of the Sacred",
+    "autor": "fonollosa",
+    "duracao": "2:11",
+    "duracao_s": 130.9,
+    "bpm": 120,
+    "compasso": "4/4 (pulso suave)",
+    "tom": "Si menor",
+    "voz": "voz feminina solista sem palavras (vocalise de soprano, vibrato nítido em 0:26 e 1:44)",
+    "letra": null,
+    "letra_pt": null,
+    "letra_provavel": null,
+    "letra_provavel_pt": null,
+    "instrumentos": [
+      "voz feminina",
+      "pads",
+      "cordas suaves"
+    ],
+    "intensidade": [
+      {
+        "tempo": "0:00–0:04",
+        "descricao": "silêncio e entrada"
+      },
+      {
+        "tempo": "0:04–0:10",
+        "descricao": "entra a voz (+20 dB)"
+      },
+      {
+        "tempo": "0:10–1:55",
+        "descricao": "frases que sobem e descem; picos por volta de 0:45, 1:28 e 1:45"
+      },
+      {
+        "tempo": "1:55–2:10",
+        "descricao": "fade até o silêncio"
+      }
+    ],
+    "clima": "sagrado",
+    "clima_secundario": "tristeza",
+    "sob_a_voz": false,
+    "loop_bom": false,
+    "cenas": [
+      "luto ou funeral íntimo",
+      "aparição de um anjo ou de uma presença divina benevolente",
+      "despedida de alguém que morreu"
+    ],
+    "loudness_lufs": -15.8,
+    "observacoes": "É bonita, mas a voz solista competiria com a voz da leitura. Fica melhor no modo \"só trilha\"."
+  },
+  {
+    "arquivo": "sagrado_4__church-choir-organ__leberch.mp3",
+    "titulo": "Church Choir Organ",
+    "autor": "leberch",
+    "duracao": "0:58",
+    "duracao_s": 58.0,
+    "bpm": null,
+    "compasso": "livre (acordes sustentados)",
+    "tom": "Lá♭ maior",
+    "voz": "coral sem palavras (provável), misturado ao órgão",
+    "letra": null,
+    "letra_pt": null,
+    "letra_provavel": null,
+    "letra_provavel_pt": null,
+    "instrumentos": [
+      "órgão de tubos",
+      "coral"
+    ],
+    "intensidade": [
+      {
+        "tempo": "0:00–0:01",
+        "descricao": "entrada rápida"
+      },
+      {
+        "tempo": "0:01–0:57",
+        "descricao": "totalmente constante, sem picos (variação de 2 dB)"
+      },
+      {
+        "tempo": "0:57–0:58",
+        "descricao": "corte com fade curto"
+      }
+    ],
+    "clima": "sagrado",
+    "clima_secundario": "calma",
+    "sob_a_voz": true,
+    "loop_bom": true,
+    "cenas": [
+      "entrada numa igreja (Igreja do Deus do Vapor e da Maquinaria, ou da Noite Eterna)",
+      "missa ou cerimônia de batismo",
+      "conversa com um bispo ou diácono"
+    ],
+    "loudness_lufs": -17.5,
+    "observacoes": "Curta (58 s), mas perfeitamente estável e com início e fim na mesma harmonia (correlação 0,94): é o loop mais fácil do conjunto. O coral se mistura ao órgão e funciona como um pad."
+  },
+  {
+    "arquivo": "sagrado_5__gregorian-regina-caeli__nickpanek.mp3",
+    "titulo": "Gregorian Regina Caeli",
+    "autor": "nickpanek",
+    "duracao": "3:18",
+    "duracao_s": 197.8,
+    "bpm": null,
+    "compasso": "livre (cantochão)",
+    "tom": "Sol menor (modal)",
+    "voz": "canto gregoriano com letra em latim: voz solista no início e coral a partir de 0:45, sobre um drone",
+    "letra": null,
+    "letra_pt": null,
+    "letra_provavel": "\"Regina caeli, laetare, alleluia. Quia quem meruisti portare, alleluia. Resurrexit, sicut dixit, alleluia. Ora pro nobis Deum, alleluia.\" (antífona mariana do tempo pascal). Deduzido do título.",
+    "letra_provavel_pt": "\"Rainha do céu, alegrai-vos, aleluia. Porque aquele que merecestes trazer em vosso seio, aleluia, ressuscitou como disse, aleluia. Rogai a Deus por nós, aleluia.\"",
+    "instrumentos": [
+      "voz/coral",
+      "drone ou órgão grave",
+      "pads"
+    ],
+    "intensidade": [
+      {
+        "tempo": "0:00–0:45",
+        "descricao": "voz solista em frases curtas, com silêncios entre elas"
+      },
+      {
+        "tempo": "0:45",
+        "descricao": "entram o coral e o drone (+20 dB)"
+      },
+      {
+        "tempo": "1:25–1:50",
+        "descricao": "pico"
+      },
+      {
+        "tempo": "2:00",
+        "descricao": "queda súbita"
+      },
+      {
+        "tempo": "2:05–2:50",
+        "descricao": "retorno em ondas"
+      },
+      {
+        "tempo": "2:50–3:05",
+        "descricao": "respiro"
+      },
+      {
+        "tempo": "3:05–3:15",
+        "descricao": "último trecho forte"
+      },
+      {
+        "tempo": "3:15–3:18",
+        "descricao": "corte"
+      }
+    ],
+    "clima": "sagrado",
+    "clima_secundario": "calma",
+    "sob_a_voz": false,
+    "loop_bom": false,
+    "cenas": [
+      "ritual ou oração da Igreja numa capela",
+      "festa religiosa (Páscoa)",
+      "momento de esperança depois de uma morte"
+    ],
+    "loudness_lufs": -15.1,
+    "observacoes": "Tem letra em latim e por isso não serve para tocar por baixo da voz. A letra não foi transcrita (Whisper bloqueado)."
+  },
+  {
+    "arquivo": "sagrado_6__hallelujah-gregorian__meditativetiger.mp3",
+    "titulo": "Hallelujah Gregorian",
+    "autor": "meditativetiger",
+    "duracao": "2:19",
+    "duracao_s": 139.4,
+    "bpm": null,
+    "compasso": "livre",
+    "tom": "Fá♯ maior",
+    "voz": "provável canto masculino muito reverberado, afundado num drone (formantes fracos, vogais quase indistinguíveis)",
+    "letra": null,
+    "letra_pt": null,
+    "letra_provavel": "\"Alleluia\" (repetido), deduzido do título. Não confirmado.",
+    "letra_provavel_pt": "\"Aleluia\" (louvai a Deus)",
+    "instrumentos": [
+      "drone grave",
+      "canto masculino (provável)",
+      "pads",
+      "reverberação de catedral"
+    ],
+    "intensidade": [
+      {
+        "tempo": "0:00–0:15",
+        "descricao": "fade-in"
+      },
+      {
+        "tempo": "0:15–2:10",
+        "descricao": "nível constante, de −18 a −20 dB"
+      },
+      {
+        "tempo": "2:10–2:19",
+        "descricao": "some"
+      }
+    ],
+    "clima": "sagrado",
+    "clima_secundario": "mistério",
+    "sob_a_voz": true,
+    "loop_bom": true,
+    "cenas": [
+      "explorar as catacumbas ou cripta de uma igreja",
+      "biblioteca ou arquivo secreto da Igreja",
+      "sonho com um templo antigo"
+    ],
+    "loudness_lufs": -17.4,
+    "observacoes": "O canto é tão reverberado que funciona como textura. Por isso marquei que serve por baixo da voz, mas teste: se alguma palavra ficar audível, baixe o volume. É grave e escura, com clima de templo subterrâneo. Faz um bom loop (o timbre do início e do fim é muito parecido)."
+  },
+  {
+    "arquivo": "solidao_1__lonely__the_mountain.mp3",
+    "titulo": "Lonely",
+    "autor": "the_mountain",
+    "duracao": "2:04",
+    "duracao_s": 124.0,
+    "bpm": 81,
+    "compasso": "4/4 (o detector dá 163, o dobro)",
+    "tom": "Lá maior (ou Fá♯ menor)",
+    "voz": "sem voz",
+    "letra": null,
+    "letra_pt": null,
+    "letra_provavel": null,
+    "letra_provavel_pt": null,
+    "instrumentos": [
+      "piano",
+      "cordas/pads",
+      "baixo suave"
+    ],
+    "intensidade": [
+      {
+        "tempo": "0:00–0:05",
+        "descricao": "entra"
+      },
+      {
+        "tempo": "0:05–1:35",
+        "descricao": "constante e baixo, por volta de −24 dB"
+      },
+      {
+        "tempo": "1:35–2:00",
+        "descricao": "fica mais baixo e vazio"
+      },
+      {
+        "tempo": "2:00–2:04",
+        "descricao": "some"
+      }
+    ],
+    "clima": "solidão",
+    "clima_secundario": "tristeza",
+    "sob_a_voz": true,
+    "loop_bom": false,
+    "cenas": [
+      "o protagonista sozinho no quarto alugado, à noite",
+      "caminhada solitária por Backlund",
+      "reflexão depois de perder alguém"
+    ],
+    "loudness_lufs": -22.3,
+    "observacoes": "Suave e baixa (LUFS −22). Funciona por baixo da voz. O começo e o fim têm densidades diferentes, então o loop precisa de um crossfade longo."
+  },
+  {
+    "arquivo": "solidao_2__alone__tomomi_kato.mp3",
+    "titulo": "Alone",
+    "autor": "tomomi_kato",
+    "duracao": "5:08",
+    "duracao_s": 308.2,
+    "bpm": 66,
+    "compasso": "livre/rubato (o detector dá 132)",
+    "tom": "Mi♭ maior",
+    "voz": "sem voz",
+    "letra": null,
+    "letra_pt": null,
+    "letra_provavel": null,
+    "letra_provavel_pt": null,
+    "instrumentos": [
+      "piano solo"
+    ],
+    "intensidade": [
+      {
+        "tempo": "0:00–1:55",
+        "descricao": "frases curtas de piano com pausas, baixo"
+      },
+      {
+        "tempo": "2:00–2:30",
+        "descricao": "primeiro pico expressivo"
+      },
+      {
+        "tempo": "3:15–3:25",
+        "descricao": "segundo pico"
+      },
+      {
+        "tempo": "4:15–4:40",
+        "descricao": "terceiro pico"
+      },
+      {
+        "tempo": "4:50–5:08",
+        "descricao": "some"
+      }
+    ],
+    "clima": "solidão",
+    "clima_secundario": "calma",
+    "sob_a_voz": true,
+    "loop_bom": false,
+    "cenas": [
+      "noite de insônia escrevendo no diário",
+      "chuva na janela, esperando notícias",
+      "pausa entre arcos: o protagonista arrumando a vida"
+    ],
+    "loudness_lufs": -22.1,
+    "observacoes": "Piano solo, longo (5:08) e baixo. Os picos são de expressão, não sustos, então funciona por baixo da voz. Em tom maior, soa mais nostálgica e calma do que desesperada."
+  },
+  {
+    "arquivo": "tensao_1__seize-them__helamangile.mp3",
+    "titulo": "Seize Them",
+    "autor": "helamangile",
+    "duracao": "9:12",
+    "duracao_s": 551.7,
+    "bpm": 96,
+    "compasso": "4/4 (binário)",
+    "tom": "pouco tonal (drone; Lá menor/Fá)",
+    "voz": "textura com formantes no início (0:20–1:30) que pode ser coro sintético; vibrato por volta de 4:20",
+    "letra": null,
+    "letra_pt": null,
+    "letra_provavel": null,
+    "letra_provavel_pt": null,
+    "instrumentos": [
+      "drones graves/sub",
+      "pads sintéticos",
+      "pulso grave",
+      "coro sintético ou cordas (provável)"
+    ],
+    "intensidade": [
+      {
+        "tempo": "0:00–0:12",
+        "descricao": "fade-in"
+      },
+      {
+        "tempo": "0:12–3:20",
+        "descricao": "nível constante, por volta de −25 dB"
+      },
+      {
+        "tempo": "3:25",
+        "descricao": "primeiro pico leve"
+      },
+      {
+        "tempo": "5:05–5:20",
+        "descricao": "pico (−17 dB)"
+      },
+      {
+        "tempo": "6:10",
+        "descricao": "pico curto"
+      },
+      {
+        "tempo": "8:20–8:35",
+        "descricao": "último pico"
+      },
+      {
+        "tempo": "8:40–9:12",
+        "descricao": "fade final"
+      }
+    ],
+    "clima": "tensão",
+    "clima_secundario": "mistério",
+    "sob_a_voz": true,
+    "loop_bom": true,
+    "cenas": [
+      "espionagem ou tocaia numa rua de Backlund",
+      "infiltração numa organização secreta (Ordem da Aurora, Escola de Pensamento da Rosa)",
+      "investigação metódica de pistas"
+    ],
+    "loudness_lufs": -22.1,
+    "observacoes": "Longa (9:12) e constante: é a melhor faixa de tensão por baixo da voz. Os picos são graduais. Começo e fim têm timbre parecido, então faz loop."
+  },
+  {
+    "arquivo": "tristeza_1__cinematic-sad-piano__ludosoundx.mp3",
+    "titulo": "Cinematic Sad Piano",
+    "autor": "ludosoundx",
+    "duracao": "1:45",
+    "duracao_s": 104.8,
+    "bpm": 98,
+    "compasso": "4/4",
+    "tom": "Lá menor (progressão com Fá maior)",
+    "voz": "sem voz",
+    "letra": null,
+    "letra_pt": null,
+    "letra_provavel": null,
+    "letra_provavel_pt": null,
+    "instrumentos": [
+      "piano",
+      "cordas/pads (a partir de 0:38)"
+    ],
+    "intensidade": [
+      {
+        "tempo": "0:00–0:38",
+        "descricao": "piano sozinho"
+      },
+      {
+        "tempo": "0:38",
+        "descricao": "entram as cordas e o som fica mais cheio, sem salto de volume"
+      },
+      {
+        "tempo": "0:38–1:38",
+        "descricao": "estável (variação de ±2 dB)"
+      },
+      {
+        "tempo": "1:38–1:45",
+        "descricao": "fade"
+      }
+    ],
+    "clima": "tristeza",
+    "clima_secundario": "solidão",
+    "sob_a_voz": true,
+    "loop_bom": true,
+    "cenas": [
+      "funeral de um companheiro",
+      "carta de despedida",
+      "memória de alguém que morreu"
+    ],
+    "loudness_lufs": -18.6,
+    "observacoes": "É muito estável (dinâmica de 3,7 dB), o que a deixa perfeita para tocar por baixo da voz. O loop fica bom cortando o fade final (usar 0:00–1:38)."
+  }
+]
