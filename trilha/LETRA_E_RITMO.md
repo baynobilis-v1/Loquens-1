@@ -28,7 +28,7 @@ Cada faixa tem duas partes: **ritmo** (andamento, compasso, onde há batida) e *
 | sagrado_6 | — | livre | livre | nenhuma palavra reconhecível |
 | solidao_1 | 81 | 4/4 | firme | instrumental |
 | solidao_2 | 66 | livre/rubato | rubato | instrumental |
-| tensao_1 | 96 | 4/4 | quase nenhum | ⏳ em transcrição |
+| tensao_1 | 96 | 4/4 | quase nenhum | sem palavras |
 | tristeza_1 | 98 | 4/4 | firme | instrumental |
 
 ## epico_1 · Sacred Cinematic Choir
@@ -184,7 +184,7 @@ Cada faixa tem duas partes: **ritmo** (andamento, compasso, onde há batida) e *
 ## tensao_1 · Seize Them
 **Ritmo:** Pulsação grave muito fraca em ~96 BPM, constante por 9 minutos. Na prática não se sente batida, só um latejar.
 
-**Letra:** ⏳ transcrição em andamento. Voz detectada: textura com formantes no início (0:20–1:30) que pode ser coro sintético; vibrato por volta de 4:20.
+**Letra (sem palavras):** Em 9 minutos o Whisper não encontrou fala real. Ele só produziu duas frases em inglês repetidas (em 4:00 e 5:58), com 92–94% de probabilidade de não haver fala: são alucinações, descartadas. A textura parecida com voz é coro sintético ou pad, sem texto. Pode tocar por baixo da voz da leitura.
 
 ## tristeza_1 · Cinematic Sad Piano
 **Ritmo:** **99 BPM** (4/4) muito estável. O piano faz notas rápidas (4 a 5 por segundo) e o pulso fica mais claro depois de 0:45.
