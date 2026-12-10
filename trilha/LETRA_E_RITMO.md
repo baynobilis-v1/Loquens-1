@@ -22,7 +22,7 @@ Cada faixa tem duas partes: **ritmo** (andamento, compasso, onde há batida) e *
 | medo_3 | 95 | 4/4 | firme (até 0:40) | instrumental |
 | sagrado_1 | — | livre | livre | ⏳ em transcrição |
 | sagrado_2 | 120 | ternário | suave | instrumental |
-| sagrado_3 | 120 | 4/4 | firme | ⏳ em transcrição |
+| sagrado_3 | 120 | 4/4 | firme | sem palavras |
 | sagrado_4 | — | livre | livre | ⏳ em transcrição |
 | sagrado_5 | — | livre | livre (cantochão) | transcrita |
 | sagrado_6 | — | livre | livre | ⏳ em transcrição |
@@ -114,7 +114,7 @@ Cada faixa tem duas partes: **ritmo** (andamento, compasso, onde há batida) e *
 ## sagrado_3 · Echoes of the Sacred
 **Ritmo:** **120 BPM** (4/4) suave e muito estável do começo ao fim, sem percussão forte.
 
-**Letra:** ⏳ transcrição em andamento. Voz detectada: voz feminina solista sem palavras (vocalise de soprano, vibrato nítido em 0:26 e 1:44).
+**Letra (sem palavras):** A voz feminina canta só vogais ("Ah…"), sem texto. O Whisper devolveu "Ah..." em 0:30–0:48 e 1:44–1:56. No meio (0:48–1:44) ele "inventou" a frase "I'm sorry" repetida, mas com 93% de probabilidade de não haver fala: é uma alucinação conhecida do modelo em trechos só de música, então foi descartada.
 
 ## sagrado_4 · Church Choir Organ
 **Ritmo:** Livre: acordes sustentados de órgão, sem batida.
