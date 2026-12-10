@@ -12,7 +12,7 @@ Cada faixa tem duas partes: **ritmo** (andamento, compasso, onde há batida) e *
 |---|---|---|---|---|
 | epico_1 | — | livre | livre | sem palavras |
 | epico_2 | 132 | 4/4 | firme (a partir de 1:00) | instrumental |
-| epico_3 | 120 | 4/4 | firme | ⏳ em transcrição |
+| epico_3 | 120 | 4/4 | firme | transcrita |
 | epico_4 | 100 | 4/4 | fraco (a partir de 1:15) | transcrita |
 | epico_5 | — | livre | livre | ininteligível |
 | loucura_1 | 78 | ternário | fraco, regular | instrumental |
@@ -44,7 +44,34 @@ Cada faixa tem duas partes: **ritmo** (andamento, compasso, onde há batida) e *
 ## epico_3 · Noctis Triumphus
 **Ritmo:** **120 BPM** (4/4) firme a partir de 0:30, com ostinato de tambores e cordas. O trecho mais denso fica entre 1:30 e 2:00 (5 a 6 ataques por segundo). Entre 2:00 e 2:15 a batida fica mais rala e volta em seguida. É a faixa mais rítmica do conjunto.
 
-**Letra:** ⏳ transcrição em andamento. Voz detectada: coral (provável, a partir de 1:30); sílabas latinas não transcritas.
+**Letra (transcrita):** Texto em latim moderno, escrito para a música (não é litúrgico). O tema é a **razão humana se libertando dos deuses e dos altares**: "Frange vincula", "Flamma rationis crescit", "Delenda sunt numina". Combina com a Ordem da Aurora ao contrário, com a Escola de Pensamento da Rosa, com o confronto com deuses e com o próprio título ("Triunfo da Noite"). A transcrição tem confiança média, e as linhas com (?) são reconstruções minhas. Descartei duas alucinações do Whisper: sílabas "bɔː" em 1:48–2:18 e frases em inglês de 2:48 até o fim. **Atenção:** como tem letra, a faixa não serve para tocar por baixo da voz da leitura.
+
+| Latim | Português |
+|---|---|
+| [0:00] Sancta nox (?) | Noite santa |
+| [0:15] Aperi oculos | Abre os olhos |
+| [0:19] Sancta nox (?) | Noite santa |
+| [0:22] Frange vincula | Quebra as correntes |
+| [0:26] Nunc, nunc, mens mea, in silentio tibi confide (?) | Agora, agora, minha mente, no silêncio confia em ti |
+| [0:42] Ex umbris mendacium (?), ex lapide altarium | Das sombras, a mentira; da pedra dos altares |
+| [0:50] Superbia surgit (?) | O orgulho se ergue |
+| [0:54] Veritas humana | Verdade humana |
+| [0:59] Per vocem noctis (?) | Pela voz da noite |
+| [1:02] Ignem sterilem delet (?) | Apaga o fogo estéril |
+| [1:06] Flamma rationis crescit | A chama da razão cresce |
+| [1:10] Corda liberans | Libertando os corações |
+| [1:14] Libera, libera tandem | Livre, livre enfim |
+| [1:18] Liberat lucem naturae | Liberta a luz da natureza |
+| [1:26] Nox profunda, lumen verum | Noite profunda, luz verdadeira |
+| [1:34] Nunc, nunc, mens mea | Agora, agora, minha mente |
+| [1:37] in corde pavoris | no coração do medo |
+| [1:40] fax… surgit (?) | uma tocha se ergue |
+| [1:48–2:18] coral sem texto reconhecível | — |
+| [2:18] In altum levamus (?) | Ao alto erguemos |
+| [2:22] Amen | Amém |
+| [2:25] Delenda sunt numina | Os deuses devem ser destruídos |
+| [2:30] Nox profunda, lumen verum | Noite profunda, luz verdadeira |
+| [2:48–fim] instrumental / sem texto | — |
 
 ## epico_4 · Lux Aeterna
 **Ritmo:** Sem pulso até 1:15. Depois, **~100 BPM** (4/4) com pulso fraco a médio, mais claro entre 3:30 e 3:50.
