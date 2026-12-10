@@ -10,7 +10,7 @@ Cada faixa tem duas partes: **ritmo** (andamento, compasso, onde há batida) e *
 
 | Faixa | BPM | Compasso | Pulso | Voz / letra |
 |---|---|---|---|---|
-| epico_1 | — | livre | livre | ⏳ em transcrição |
+| epico_1 | — | livre | livre | sem palavras |
 | epico_2 | 132 | 4/4 | firme (a partir de 1:00) | instrumental |
 | epico_3 | 120 | 4/4 | firme | ⏳ em transcrição |
 | epico_4 | 100 | 4/4 | fraco (a partir de 1:15) | transcrita |
@@ -34,7 +34,7 @@ Cada faixa tem duas partes: **ritmo** (andamento, compasso, onde há batida) e *
 ## epico_1 · Sacred Cinematic Choir
 **Ritmo:** Sem pulso: o tempo é livre, e o coral e as cordas andam em acordes longos. O detector oscila entre 115 e 170 BPM, sinal de que não há batida.
 
-**Letra:** ⏳ transcrição em andamento. Voz detectada: coral sem palavras + voz solista aguda com vibrato e glissandos (aprox. 0:25 e 1:43).
+**Letra (sem palavras):** O Whisper não encontrou nenhuma palavra: a detecção de idioma ficou indecisa (inglês 29%, russo 12%, latim 10%) e não saiu nenhum segmento. O coral e a voz solista cantam **vogais, sem texto** (vocalise: "ah", "oh").
 
 ## epico_2 · Divine Horizon
 **Ritmo:** Sem pulso até 0:45. A partir de 1:00 firma em **132 BPM** (4/4), com pulso mais forte entre 1:15 e 3:10. A batida some no final (3:15).
