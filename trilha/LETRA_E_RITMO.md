@@ -23,7 +23,7 @@ Cada faixa tem duas partes: **ritmo** (andamento, compasso, onde há batida) e *
 | sagrado_1 | — | livre | livre | ⏳ em transcrição |
 | sagrado_2 | 120 | ternário | suave | instrumental |
 | sagrado_3 | 120 | 4/4 | firme | sem palavras |
-| sagrado_4 | — | livre | livre | ⏳ em transcrição |
+| sagrado_4 | — | livre | livre | sem palavras |
 | sagrado_5 | — | livre | livre (cantochão) | transcrita |
 | sagrado_6 | — | livre | livre | nenhuma palavra reconhecível |
 | solidao_1 | 81 | 4/4 | firme | instrumental |
@@ -119,7 +119,7 @@ Cada faixa tem duas partes: **ritmo** (andamento, compasso, onde há batida) e *
 ## sagrado_4 · Church Choir Organ
 **Ritmo:** Livre: acordes sustentados de órgão, sem batida.
 
-**Letra:** ⏳ transcrição em andamento. Voz detectada: coral sem palavras (provável), misturado ao órgão.
+**Letra (sem palavras):** O Whisper não encontrou nenhuma palavra. O coral se mistura ao órgão como um pad de vogais, sem texto.
 
 ## sagrado_5 · Gregorian Regina Caeli
 **Ritmo:** Livre: cantochão (ritmo das palavras), sem batida.
