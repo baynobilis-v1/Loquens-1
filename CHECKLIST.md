@@ -11,7 +11,7 @@ Atualizado em 15/12/2026. Marque `[x]` quando terminar.
 
 ## Trilha sonora: a fazer
 
-- [ ] **Decidir se as 20 primeiras músicas entram no app.** Elas (sagrado, épico, solidão etc.) não estão na pasta do Drive com as 25.
+- [ ] **Total do app: 45 músicas** (as 20 primeiras + as 25 do Drive). Hoje há 40 no GitHub.
 
 - [ ] **Faltam 5 músicas no GitHub.** Elas estão no Google Drive, mas o conector do Drive não consegue me passar arquivos de áudio desse tamanho. Envie para a pasta `trilha/` do repositório, como as outras:
   - `luis_humanoide-victorian-violin-waltz`

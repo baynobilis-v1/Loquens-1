@@ -34,4 +34,4 @@ São as músicas da pasta do Google Drive que estão sendo colocadas no app. A t
 
 **Volume:** a faixa mais alta (felicidade_1, −10 LUFS) e a mais baixa (ternura_1, −33 LUFS) têm 23 dB de diferença. Se o app tocar todas no mesmo volume, umas vão parecer gritar e outras sumir. O ideal é ajustar cada uma para cerca de −20 LUFS (posso gerar as cópias ajustadas).
 
-**As 20 primeiras músicas analisadas** (sagrado, épico, solidão etc., em `fichas.json`) **não estão nessa pasta do Drive**, então hoje não entram no app.
+**O app usa 45 músicas:** estas 25 do Drive mais as 20 primeiras (sagrado, épico, medo, loucura, tensão, solidão, tristeza), que estão em `fichas.json` e `RESUMO.md`. Hoje há 40 no GitHub; faltam as 5 marcadas com ⏳.
