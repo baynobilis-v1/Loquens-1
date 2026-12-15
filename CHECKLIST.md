@@ -10,7 +10,12 @@ Atualizado em 15/12/2026. Marque `[x]` quando terminar.
 
 ## Trilha sonora: a fazer
 
-- [ ] **Faltam 5 músicas.** Você falou em 25 novas, mas só 20 chegaram ao repositório (commit "20 músicas novas"). Envie as outras 5.
+- [ ] **Faltam 5 músicas no GitHub.** Elas estão no Google Drive, mas o conector do Drive não consegue me passar arquivos de áudio desse tamanho. Envie para a pasta `trilha/` do repositório, como as outras:
+  - `luis_humanoide-victorian-violin-waltz`
+  - `lunarboommusic-victorian-love-waltz`
+  - `pianocafe_kumi-halloween-pianonightmare-friday`
+  - `leberch-serene`
+  - `leberch-ambient-ambient-music`
 - [ ] **Confirmar se as músicas novas têm voz.** As cenas foram escolhidas sem rodar o Whisper nelas. Se alguma tiver letra, ela deixa de servir por baixo da voz da leitura.
 - [ ] **Igualar o volume das 40 faixas.** A diferença é enorme: felicidade_1 está em −10 LUFS e ternura_1 em −33 LUFS. Sugestão: normalizar todas para cerca de −20 LUFS (o app pode fazer isso ou podemos gerar cópias ajustadas).
 - [ ] **Definir cortes e pontos de loop.** Exemplos: medo_1 de 0:00 a 1:40, epico_3 a partir de 0:05, tristeza_1 de 0:00 a 1:38. Os tempos estão nas fichas.
