@@ -1,0 +1,13 @@
+{
+  "appId": "com.bynobilis.loquens",
+  "appName": "Loquens",
+  "webDir": "www",
+  "server": {
+    "url": "https://loquens.bynobilis.com",
+    "cleartext": false,
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#030817"
+  }
+}
