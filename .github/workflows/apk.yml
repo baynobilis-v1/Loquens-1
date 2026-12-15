@@ -30,11 +30,23 @@ jobs:
           java-version: 21
 
       - name: Instalar dependências
-        run: npm install --no-audit --no-fund
+        env:
+          GOOGLE_SERVICES_B64: ${{ secrets.GOOGLE_SERVICES_B64 }}
+        run: |
+          npm install --no-audit --no-fund
+          # login nativo do Google: só entra quando o arquivo do Firebase estiver nos segredos
+          if [ -n "$GOOGLE_SERVICES_B64" ]; then npm install --no-audit --no-fund @capacitor-firebase/authentication@^7.0.0 firebase@^11.0.0; fi
 
       - name: Criar projeto Android
+        env:
+          GOOGLE_SERVICES_B64: ${{ secrets.GOOGLE_SERVICES_B64 }}
         run: |
           npx cap add android
+          if [ -n "$GOOGLE_SERVICES_B64" ]; then
+            echo "$GOOGLE_SERVICES_B64" | base64 -d > android/app/google-services.json
+            echo "ext.rgcfaIncludeGoogle = true" >> android/variables.gradle
+            echo "login nativo: ligado"
+          fi
           npx @capacitor/assets generate --android \
             --iconBackgroundColor '#01071b' --iconBackgroundColorDark '#01071b' \
             --splashBackgroundColor '#030817' --splashBackgroundColorDark '#030817' || echo "aviso: ícones não gerados"
