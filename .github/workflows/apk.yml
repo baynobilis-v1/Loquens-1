@@ -36,10 +36,24 @@ jobs:
         run: |
           npx cap add android
           npx @capacitor/assets generate --android \
-            --iconBackgroundColor '#030817' --iconBackgroundColorDark '#030817' \
+            --iconBackgroundColor '#01071b' --iconBackgroundColorDark '#01071b' \
             --splashBackgroundColor '#030817' --splashBackgroundColorDark '#030817' || echo "aviso: ícones não gerados"
+          # Permissões e serviço para ler com a tela apagada ou fora do app
+          python3 - <<'PY'
+          p='android/app/src/main/AndroidManifest.xml';s=open(p).read()
+          perms=['FOREGROUND_SERVICE','FOREGROUND_SERVICE_MEDIA_PLAYBACK','WAKE_LOCK','POST_NOTIFICATIONS']
+          add=''.join('    <uses-permission android:name="android.permission.%s" />\n'%x for x in perms if 'android.permission.%s"'%x not in s)
+          s=s.replace('<application',add+'    <application',1)
+          svc=('        <receiver android:name="io.capawesome.capacitorjs.plugins.foregroundservice.NotificationActionBroadcastReceiver" />\n'
+               '        <service android:name="io.capawesome.capacitorjs.plugins.foregroundservice.AndroidForegroundService" android:foregroundServiceType="mediaPlayback" />\n')
+          s=s.replace('</application>',svc+'    </application>',1)
           # Android 11+: permite encontrar o mecanismo de voz do aparelho
-          sed -i 's#</manifest>#    <queries><intent><action android:name="android.intent.action.TTS_SERVICE" /></intent></queries>\n</manifest>#' android/app/src/main/AndroidManifest.xml
+          s=s.replace('</manifest>','    <queries><intent><action android:name="android.intent.action.TTS_SERVICE" /></intent></queries>\n</manifest>',1)
+          open(p,'w').write(s)
+          PY
+          mkdir -p android/app/src/main/res/drawable
+          cp extra/ic_stat_loquens.xml android/app/src/main/res/drawable/
+          grep -n "permission\|service\|receiver" android/app/src/main/AndroidManifest.xml
           # número da versão sobe a cada build, para atualizar por cima
           sed -i "s/versionCode [0-9]*/versionCode ${{ github.run_number }}/; s/versionName \"[^\"]*\"/versionName \"1.0.${{ github.run_number }}\"/" android/app/build.gradle
           npx cap sync android
