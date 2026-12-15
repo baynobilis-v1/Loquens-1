@@ -7,8 +7,11 @@ Atualizado em 15/12/2026. Marque `[x]` quando terminar.
 - [x] Analisar as 20 primeiras músicas: `trilha/fichas.json` e `trilha/RESUMO.md`
 - [x] Transcrever as letras com o Whisper e medir o ritmo: `trilha/LETRA_E_RITMO.md`
 - [x] Sugerir cenas para as 20 músicas novas: `trilha/CENAS_NOVAS.md`
+- [x] Tabela das 25 músicas do app, ligando o nome no Drive ao nome no repositório: `trilha/APP_25.md`
 
 ## Trilha sonora: a fazer
+
+- [ ] **Decidir se as 20 primeiras músicas entram no app.** Elas (sagrado, épico, solidão etc.) não estão na pasta do Drive com as 25.
 
 - [ ] **Faltam 5 músicas no GitHub.** Elas estão no Google Drive, mas o conector do Drive não consegue me passar arquivos de áudio desse tamanho. Envie para a pasta `trilha/` do repositório, como as outras:
   - `luis_humanoide-victorian-violin-waltz`
