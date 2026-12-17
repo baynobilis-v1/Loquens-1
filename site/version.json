@@ -1,0 +1,19 @@
+{
+  "v": "2.112.14",
+  "data": "17/12/26",
+  "notas": [
+    "IA protegida com App Check (Fraud Defense, grátis)",
+    "Corrige a atualização que ficou presa na v2.112.8",
+    "Perfil: foto, nome, números de leitura, sincronização, backup e entrar com Google",
+    "Histórico de leitura no menu e no Perfil",
+    "Lupa na barra de cima: pesquisa dentro da obra",
+    "Ao selecionar um trecho: Nota, Traduzir, Pesquisar e Compartilhar",
+    "Ouvir sumário: lê os capítulos do volume em voz alta",
+    "Voz automática pelo idioma da obra",
+    "Sobre o documento: idioma, observação, revisão por IA e resumo de cada capítulo",
+    "Sincronização dividida em partes, sem o limite de tamanho",
+    "Idiomas da voz com nomes legíveis",
+    "Leitura limpa com toques, volumes no sumário, marcar página tocando na frase, tempo para desligar com fechar o app, tela acesa por 10 min e Continuar lendo?"
+  ],
+  "apk": ""
+}
