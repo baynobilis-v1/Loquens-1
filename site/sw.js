@@ -1,5 +1,5 @@
 /* Loquens — funcionamento offline */
-const V = 'loquens-v26';
+const V = 'loquens-v27';
 const CORE = [
   '/', '/index.html', '/manifest.webmanifest',
   '/favicon.ico', '/icones/favicon-v5.png', '/icones/apple-touch-icon-v5.png',

@@ -624,7 +624,7 @@ document.getElementById('iskip').onclick=close;I.addEventListener('click',close)
   <a data-hist><svg class="si" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/></svg>Histórico</a>
   <a data-go="set"><svg class="si" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>Configurações</a>
   <a data-go="out" id="navOut"><svg class="si" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 4H5v16h5"/><path d="M14 8l4 4-4 4"/><path d="M18 12H9"/></svg>Sair da conta</a>
-  <div class="ft">SPECULUM LOQUENS · v2.112.13</div>
+  <div class="ft">SPECULUM LOQUENS · v<span class="appV"></span></div>
 </nav>
 
 <!-- ===== Topo comum das telas ===== -->
@@ -694,7 +694,7 @@ document.getElementById('iskip').onclick=close;I.addEventListener('click',close)
   <div class="bk" id="bk"></div>
   <button class="tocL" id="tocL" type="button">Ouvir sumário</button>
   <div id="toc"></div>
-  <div class="rft">SPECULUM LOQUENS · v2.112.13</div>
+  <div class="rft">SPECULUM LOQUENS · v<span class="appV"></span></div>
 </aside>
 <main>
   <div class="rtop" id="rtop">
@@ -836,8 +836,8 @@ document.getElementById('iskip').onclick=close;I.addEventListener('click',close)
     <label class="srow"><span><b>Perguntar "Continuar lendo?"</b><small>Depois de 2 horas sem tocar na tela e sem tempo para desligar. Sem resposta em 1 minuto, a leitura para</small></span><input type="checkbox" class="tg" data-k="idleAsk"></label>
     <div class="ssec">Outros</div>
     <button class="srow" data-sp="pe"><span><b>Personalidade</b><small id="sumPe"></small></span><svg class="si" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
-    <button class="srow" data-sp="up"><span><b>Atualizações</b><small id="sumUp">Versão 2.112.9</small></span><i class="upDot" id="upDot"></i><svg class="si" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
-    <div class="srow st"><span><b>Sobre o Loquens</b><small>Speculum Loquens · versão <span class="appV">2.112.9</span></small></span></div>
+    <button class="srow" data-sp="up"><span><b>Atualizações</b><small id="sumUp"></small></span><i class="upDot" id="upDot"></i><svg class="si" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+    <div class="srow st"><span><b>Sobre o Loquens</b><small>Speculum Loquens · versão <span class="appV"></span></small></span></div>
   </div>
   <div class="spg" id="sp-ap" data-t="Aparência"><div class="sin"><div class="chips" id="uiT"><button data-u="escuro">Escuro</button><button data-u="claro">Claro</button><button data-u="sistema">Do aparelho</button></div></div></div>
   <div class="spg" id="sp-ini" data-t="Tela inicial"><div class="sin"><div class="chips" id="homeT"><button data-h="petroleo">Azul-petróleo</button><button data-h="marinho">Azul-marinho</button><button data-h="clima">Seguir o clima</button></div></div></div>
@@ -864,7 +864,7 @@ document.getElementById('iskip').onclick=close;I.addEventListener('click',close)
   <label>Quando o tempo acabar</label><div class="olist" id="tmrA"></div>
   <label>Voltar/adiantar</label><div class="chips" id="skipC"><button data-s="5">5s</button><button data-s="10">10s</button><button data-s="15">15s</button><button data-s="20">20s</button></div></div></div>
   <div class="spg" id="sp-up" data-t="Atualizações"><div class="sin">
-    <div class="upBox"><div class="upL"><small>Versão instalada</small><b class="appV">2.112.9</b></div><div class="upL"><small>Versão disponível</small><b id="upNew">—</b></div></div>
+    <div class="upBox"><div class="upL"><small>Versão instalada</small><b class="appV"></b></div><div class="upL"><small>Versão disponível</small><b id="upNew">—</b></div></div>
     <p class="note" id="upSt">Toque em verificar para procurar uma versão nova.</p>
     <div id="upNotes" class="upNotes"></div>
     <div class="upBtns"><button id="upChk">Verificar agora</button><button class="pri" id="upGo" disabled>Baixar e instalar</button></div>
@@ -890,7 +890,7 @@ document.getElementById('iskip').onclick=close;I.addEventListener('click',close)
 <img class="mirror emb-d" src="img/abertura-escura.jpg" alt="Loquens"><img class="mirror emb-l" src="img/abertura-clara.jpg" alt="Loquens">
 <p>O espelho que lê para você</p>
 <button id="gbtn"><svg width="18" height="18" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>Entrar com Google</button>
-<div id="gsiBtn" style="display:flex;justify-content:center;margin-top:4px"></div><p id="lerr" style="margin-top:14px;font-size:13px"></p><div class="sig">v2.112.9</div></div></div>
+<div id="gsiBtn" style="display:flex;justify-content:center;margin-top:4px"></div><p id="lerr" style="margin-top:14px;font-size:13px"></p><div class="sig">v<span class="appV"></span></div></div></div>
 <div id="mir"><span class="eye"></span><span id="mirT"></span><small id="mirN">2-111</small><button id="mirX" aria-label="Fechar">✕</button></div>
 <div id="askM"><div><h2>Modo Espelho Mágico</h2><div style="font:600 11px Inter;letter-spacing:.2em;color:#c9a54e">ARTEFATO SELADO 2-111</div><p>Frases especiais para os fãs de Lord of the Mysteries. Você pode mudar depois em Configurações.</p>
 <button class="pri" id="mYes">Ativar</button> <button id="mNo">Agora não</button></div></div>
@@ -2175,7 +2175,7 @@ if(window.firebase&&!firebaseConfig.apiKey.startsWith('COLE')){
 
 
 /* ---------- atualizações ---------- */
-const APP_V='2.112.14';const RECAPTCHA_KEY='6LdzPkouAAAAJ97Au79XUToXLc8V6MHd9dhpgSX';let upInfo=null;
+const APP_V='2.112.15';document.querySelectorAll('.appV').forEach(e=>e.textContent=APP_V);{const su=document.getElementById('sumUp');if(su&&!su.textContent)su.textContent='Versão '+APP_V;}const RECAPTCHA_KEY='6LdzPkouAAAAJ97Au79XUToXLc8V6MHd9dhpgSX';let upInfo=null;
 const vCmp=(a,b)=>{a=String(a).split('.').map(Number);b=String(b).split('.').map(Number);for(let i=0;i<Math.max(a.length,b.length);i++){const d=(a[i]||0)-(b[i]||0);if(d)return d;}return 0;};
 const isApp=()=>!!(window.Capacitor&&window.Capacitor.isNativePlatform&&window.Capacitor.isNativePlatform());
 async function upCheck(manual){const st=$('upSt');if(manual&&st)st.textContent='Procurando…';

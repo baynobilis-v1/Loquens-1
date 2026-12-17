@@ -1,7 +1,8 @@
 {
-  "v": "2.112.14",
+  "v": "2.112.15",
   "data": "17/12/26",
   "notas": [
+    "Número da versão certo em todas as telas",
     "IA protegida com App Check (Fraud Defense, grátis)",
     "Corrige a atualização que ficou presa na v2.112.8",
     "Perfil: foto, nome, números de leitura, sincronização, backup e entrar com Google",
