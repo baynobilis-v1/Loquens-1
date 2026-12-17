@@ -15,9 +15,9 @@ Atualizado em 17/12/2026. Marque `[x]` quando terminar.
 
 
 - [ ] **Confirmar se as músicas novas têm voz.** As cenas foram escolhidas sem rodar o Whisper nelas. Se alguma tiver letra, ela deixa de servir por baixo da voz da leitura.
-- [ ] **Igualar o volume das 40 faixas.** A diferença é enorme: felicidade_1 está em −10 LUFS e ternura_1 em −33 LUFS. Sugestão: normalizar todas para cerca de −20 LUFS (o app pode fazer isso ou podemos gerar cópias ajustadas).
+- [ ] **Igualar o volume das 45 faixas.** A diferença é enorme: felicidade_1 está em −10 LUFS e ternura_1 em −33 LUFS (paz_1 também é muito baixa, −29). Sugestão: normalizar todas para cerca de −20 LUFS (o app pode fazer isso ou podemos gerar cópias ajustadas).
 - [ ] **Definir cortes e pontos de loop.** Exemplos: medo_1 de 0:00 a 1:40, epico_3 a partir de 0:05, tristeza_1 de 0:00 a 1:38. Os tempos estão nas fichas.
-- [ ] **Juntar as 40 faixas numa só lista.** As fichas (`fichas.json`) só têm as 20 primeiras; falta acrescentar as 20 novas, se você quiser os mesmos campos para todas.
+- [ ] **Juntar as 45 faixas numa só lista.** As fichas (`fichas.json`) só têm as 20 primeiras; falta acrescentar as 25 novas, se você quiser os mesmos campos para todas.
 - [ ] **Climas que ainda estão fracos:**
   - horror cósmico por baixo da voz: só horror_1 (1:42, curta);
   - mistério: só misterio_1;
