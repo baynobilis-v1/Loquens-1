@@ -132,3 +132,34 @@ Longa, baixa e estável, com ondas suaves e um pico leve em 3:35.
 - Luto prolongado depois de uma morte importante.
 - Cidade devastada depois de uma catástrofe.
 - Solidão de quem precisa esconder quem é de todos.
+
+## As 5 últimas (festa, mistério e paz)
+
+### festa_1 · Victorian Love Waltz (lunarboommusic) · 3:13 · 🎙️
+Valsa romântica em tom maior, com piano e cordas, estável do começo ao fim.
+- Baile da alta sociedade em Backlund.
+- Dança ou encontro romântico.
+- Jantar elegante numa mansão (com um segredo por trás).
+
+### festa_2 · Victorian Violin Waltz (luis_humanoide) · 0:49 · 🎧
+Valsa curta e animada de violino. Serve como vinheta.
+- Chegada a uma festa ou salão.
+- Transição alegre entre cenas.
+
+### misterio_2 · Halloween Piano Nightmare (pianocafe_kumi) · 1:57 · 🎙️
+Piano em tom menor, com arpejos rápidos e insistentes, sem sustos. É inquietante.
+- Pesadelo ou sonho estranho.
+- Mansão ou teatro com algo errado.
+- Pressa ansiosa para decifrar uma pista antes que seja tarde.
+
+### paz_1 · Serene (leberch) · 4:24 · 🎙️ ⚠️
+Notas suaves e espaçadas, em tom maior. É **muito baixa** (precisa subir o volume no app).
+- Meditação ou momento de oração em silêncio.
+- Recuperação depois de um ferimento.
+- Noite tranquila olhando a cidade da janela.
+
+### paz_2 · Ambient (leberch) · 3:30 · 🎙️
+Pad ambiente contínuo, com uma pausa curta em 1:44.
+- Viagem de trem ou de barco.
+- Paisagem ampla: campo, mar, céu de madrugada.
+- Pausa entre capítulos.
